@@ -1,3 +1,57 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: light;
+  --canvas: #fcfcfd;
+  --raised: #f0f0f3;
+  --selected: #ffefd9;
+  --ink: #1a1b1f;
+  --muted: #5b5d66;
+  --line: #dfe0e5;
+  --control: #82848d;
+  --accent: #8a4a00;
+}
+
+.dark {
+  color-scheme: dark;
+  --canvas: #17181b;
+  --raised: #222328;
+  --selected: #2c2621;
+  --ink: #ececee;
+  --muted: #a9abb3;
+  --line: #2e3036;
+  --control: #74767f;
+  --accent: #ffb35c;
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-raised: var(--raised);
+  --color-selected: var(--selected);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-control: var(--control);
+  --color-accent: var(--accent);
+  --color-signal: #ffb35c;
+  --color-on-signal: #2b1600;
+  --font-sans: var(--font-instrument);
+}
+
+@layer base {
+  body {
+    @apply bg-canvas text-ink font-sans antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply text-balance;
+  }
+
+  :focus-visible {
+    @apply outline-accent outline-2 outline-offset-2;
+  }
+}

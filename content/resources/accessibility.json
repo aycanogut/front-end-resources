@@ -1,0 +1,327 @@
+{
+  "title": "Accessibility",
+  "description": "Standards, patterns and tools for interfaces everyone can use.",
+  "groups": [
+    {
+      "title": "Learn",
+      "resources": [
+        {
+          "name": "Learn Accessibility",
+          "url": "https://web.dev/learn/accessibility",
+          "description": "A practical course on building and testing accessible interfaces.",
+          "chooseWhen": "You want the basics before you reach for checklists and tools.",
+          "compareWith": ["The A11Y Project"],
+          "type": "course",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2023-02-14",
+          "checkedAt": "2026-12-26",
+          "pick": true
+        },
+        {
+          "name": "The A11Y Project",
+          "url": "https://www.a11yproject.com/",
+          "description": "Community articles and resources that make accessibility approachable.",
+          "type": "article",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2023-03-14",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "WebAIM",
+          "url": "https://webaim.org/",
+          "description": "Long-running guides and research on web accessibility.",
+          "type": "article",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2023-01-11",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Accessibility Developer Guide",
+          "url": "https://www.accessibility-developer-guide.com/",
+          "description": "Working examples and screen reader setup for developers.",
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2023-01-11",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "A Complete Guide to Accessible Components",
+          "url": "https://www.smashingmagazine.com/2021/03/complete-guide-accessible-front-end-components/",
+          "description": "Links to accessible implementations for most common components.",
+          "type": "article",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2021-08-19",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "The Importance of Manual Accessibility Testing",
+          "url": "https://www.smashingmagazine.com/2018/09/importance-manual-accessibility-testing/",
+          "description": "Explains what automated checks miss.",
+          "type": "article",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2021-09-02",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Inclusive Components",
+          "url": "https://inclusive-components.design/",
+          "description": "Heydon Pickering builds common components inclusively, one by one.",
+          "type": "book",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Introduction to Web Accessibility",
+          "url": "https://www.w3.org/WAI/fundamentals/accessibility-intro/",
+          "description": "The W3C's own starting point.",
+          "type": "article",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26"
+        },
+        {
+          "name": "Adrian Roselli",
+          "url": "https://adrianroselli.com/",
+          "description": "Rigorous, tested articles on accessible tables, controls and ARIA.",
+          "type": "blog",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Sara Soueidan",
+          "url": "https://www.sarasoueidan.com/",
+          "description": "Detailed articles on accessible, inclusive interface engineering.",
+          "type": "blog",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Scott O'Hara",
+          "url": "https://www.scottohara.me/",
+          "description": "Precise writing about ARIA and accessible components.",
+          "type": "blog",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Accessibility in Government",
+          "url": "https://accessibility.blog.gov.uk/",
+          "description": "How large public services test and improve accessibility.",
+          "type": "blog",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Practical Accessibility",
+          "url": "https://practical-accessibility.today/",
+          "description": "Sara Soueidan's structured course for designers and developers.",
+          "type": "course",
+          "level": "intermediate",
+          "price": "paid",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "Standards and patterns",
+      "resources": [
+        {
+          "name": "ARIA Authoring Practices Guide",
+          "url": "https://www.w3.org/WAI/ARIA/apg/",
+          "description": "Keyboard behavior and roles for each widget, straight from the W3C.",
+          "chooseWhen": "You build a custom widget and need its keyboard behavior.",
+          "compareWith": ["A11Y Nutrition Cards"],
+          "type": "reference",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "pick": true
+        },
+        {
+          "name": "WCAG 2.2",
+          "url": "https://www.w3.org/TR/WCAG22/",
+          "description": "The current W3C accessibility standard.",
+          "type": "reference",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26"
+        },
+        {
+          "name": "WCAG 2.2 Quick Reference",
+          "url": "https://www.w3.org/WAI/WCAG22/quickref/",
+          "description": "A filterable version of the criteria with techniques.",
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26"
+        },
+        {
+          "name": "A11Y Nutrition Cards",
+          "url": "https://davatron5000.github.io/a11y-nutrition-cards/",
+          "description": "Expected keyboard and screen reader behavior per component, in short cards.",
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2024-11-14",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Accessibility Support",
+          "url": "https://a11ysupport.io/",
+          "description": "Shows how screen readers really handle HTML, ARIA and CSS features.",
+          "type": "reference",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "A11Y Style Guide",
+          "url": "https://a11y-style-guide.com/style-guide/",
+          "description": "A living pattern library with accessible markup.",
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2024-11-14",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "MagentaA11y",
+          "url": "https://www.magentaa11y.com/",
+          "description": "Writes accessibility acceptance criteria you can paste into a ticket.",
+          "type": "reference",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "Test",
+      "resources": [
+        {
+          "name": "axe DevTools",
+          "url": "https://www.deque.com/axe/devtools/",
+          "description": "Finds accessibility problems from the browser DevTools.",
+          "chooseWhen": "You want to catch common problems while you develop.",
+          "compareWith": ["WAVE"],
+          "type": "tool",
+          "level": "all",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "WAVE",
+          "url": "https://wave.webaim.org/",
+          "description": "Overlays accessibility errors directly on the page.",
+          "type": "tool",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "A11Y Project Checklist",
+          "url": "https://www.a11yproject.com/checklist/",
+          "description": "A WCAG-based checklist for reviewing a page by hand.",
+          "type": "reference",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2021-08-19",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "WhoCanUse",
+          "url": "https://www.whocanuse.com/",
+          "description": "Shows how a color combination looks to people with different types of vision.",
+          "type": "tool",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2023-01-11",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "WebAIM Contrast Checker",
+          "url": "https://webaim.org/resources/contrastchecker/",
+          "description": "Checks text contrast against WCAG AA and AAA.",
+          "type": "tool",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Accessibility Insights",
+          "url": "https://accessibilityinsights.io/",
+          "description": "Microsoft's guided tests, including the checks that need a person.",
+          "chooseWhen": "You need a guided manual review, not only an automatic scan.",
+          "compareWith": ["axe DevTools", "WAVE"],
+          "type": "tool",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "axe-core",
+          "url": "https://github.com/dequelabs/axe-core",
+          "description": "The engine behind many accessibility tools, for use in your own tests.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "NVDA",
+          "url": "https://www.nvaccess.org/",
+          "description": "A free screen reader for Windows, essential for real testing.",
+          "type": "tool",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Pa11y",
+          "url": "https://pa11y.org/",
+          "description": "Command line accessibility checks for scripts and CI.",
+          "type": "tool",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Colour Contrast Analyser",
+          "url": "https://vispero.com/colour-contrast-analyser/",
+          "description": "A desktop picker that checks contrast anywhere on screen.",
+          "type": "tool",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    }
+  ]
+}

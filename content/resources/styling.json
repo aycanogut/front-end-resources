@@ -1,0 +1,726 @@
+{
+  "title": "CSS & Styling",
+  "description": "Learn CSS, lay out pages and choose styling tools.",
+  "groups": [
+    {
+      "title": "Learn CSS",
+      "resources": [
+        {
+          "name": "Learn CSS",
+          "url": "https://web.dev/learn/css",
+          "description": "A modular course that covers modern CSS from selectors to container queries.",
+          "chooseWhen": "You want a complete modern foundation, or need to fill gaps in one area.",
+          "compareWith": ["CSS for JavaScript Developers"],
+          "type": "course",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26",
+          "pick": true
+        },
+        {
+          "name": "CSS for JavaScript Developers",
+          "url": "https://css-for-js.dev/",
+          "description": "Josh Comeau's interactive course for developers who fight with CSS instead of understanding it.",
+          "type": "course",
+          "level": "intermediate",
+          "price": "paid",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Modern CSS Solutions",
+          "url": "https://moderncss.dev/",
+          "description": "Stephanie Eckles revisits old CSS problems with current techniques.",
+          "type": "article",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2021-08-19",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Ahmad Shadeed",
+          "url": "https://ishadeed.com/",
+          "description": "Deep visual articles on layout, new CSS features and real interface problems.",
+          "type": "blog",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Defensive CSS",
+          "url": "https://defensivecss.dev/",
+          "description": "Patterns that keep layouts from breaking when content is longer than the mockup.",
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "CSS-Tricks",
+          "url": "https://css-tricks.com/",
+          "description": "A large archive of CSS articles, guides and an almanac of properties.",
+          "type": "blog",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2021-09-24",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Understanding Layout Algorithms",
+          "url": "https://www.joshwcomeau.com/css/understanding-layout-algorithms/",
+          "description": "The mental model that explains why the same property behaves differently in each layout mode.",
+          "type": "article",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2022-03-31",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "CSS Variables 101",
+          "url": "https://ishadeed.com/article/css-vars-101/",
+          "description": "A practical introduction to custom properties.",
+          "type": "article",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2023-09-29",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "New Viewport Units",
+          "url": "https://ishadeed.com/article/new-viewport-units/",
+          "description": "Why 100vh breaks on mobile and how the small, large and dynamic units fix it.",
+          "type": "article",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2023-07-13",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "CSS on MDN",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/CSS",
+          "description": "The full property reference, with syntax, examples and support data.",
+          "type": "docs",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "CSS Reference",
+          "url": "https://cssreference.io/",
+          "description": "A visual guide to the most used CSS properties.",
+          "type": "reference",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2021-09-30",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "CSS { In Real Life }",
+          "url": "https://css-irl.info/",
+          "description": "Michelle Barker on practical CSS from day-to-day work.",
+          "type": "blog",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2021-08-19",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Adam Argyle",
+          "url": "https://nerdy.dev/",
+          "description": "Short posts and demos of the newest CSS features.",
+          "type": "blog",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Bram.us",
+          "url": "https://www.bram.us/",
+          "description": "Bramus Van Damme on scroll-driven animations, view transitions and CSS news.",
+          "type": "blog",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Lea Verou",
+          "url": "https://lea.verou.me/",
+          "description": "CSS, color and web standards from a CSS Working Group member.",
+          "type": "blog",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Miriam Suzanne",
+          "url": "https://www.miriamsuzanne.com/",
+          "description": "Writing from one of the people behind cascade layers and container queries.",
+          "type": "blog",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "CUBE CSS",
+          "url": "https://cube.fyi/",
+          "description": "A methodology that works with the cascade instead of against it.",
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Specificity Calculator",
+          "url": "https://specificity.keegan.st/",
+          "description": "Shows visually why one selector beats another.",
+          "type": "tool",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "Layout",
+      "resources": [
+        {
+          "name": "An Interactive Guide to Flexbox",
+          "url": "https://www.joshwcomeau.com/css/interactive-guide-to-flexbox/",
+          "description": "Teaches flexbox with controls you can drag instead of static diagrams.",
+          "chooseWhen": "You use flexbox by trial and error and want it to finally make sense.",
+          "compareWith": ["An Interactive Guide to CSS Grid"],
+          "type": "article",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2022-11-24",
+          "checkedAt": "2026-12-26",
+          "pick": true
+        },
+        {
+          "name": "An Interactive Guide to CSS Grid",
+          "url": "https://www.joshwcomeau.com/css/interactive-guide-to-grid/",
+          "description": "The same interactive approach applied to grid.",
+          "type": "article",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "A Complete Guide to CSS Grid",
+          "url": "https://css-tricks.com/complete-guide-css-grid-layout/",
+          "description": "A property by property grid reference worth keeping open while you work.",
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2021-08-19",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Every Layout",
+          "url": "https://every-layout.dev/",
+          "description": "Composable layout primitives that adapt without piles of media queries.",
+          "type": "book",
+          "level": "intermediate",
+          "price": "freemium",
+          "addedAt": "2021-08-19",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "SmolCSS",
+          "url": "https://smolcss.dev/",
+          "description": "Minimal snippets for layouts and components using modern CSS.",
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2021-08-19",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "CSS Layout",
+          "url": "https://csslayout.io/",
+          "description": "A collection of common layouts and patterns implemented in plain CSS.",
+          "type": "reference",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2021-08-19",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "CSS Grid Generator",
+          "url": "https://cssgridgenerator.io/",
+          "description": "Draw a grid visually and copy the code.",
+          "type": "tool",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2025-04-16",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "A Complete Guide to Flexbox",
+          "url": "https://css-tricks.com/snippets/css/a-guide-to-flexbox/",
+          "description": "The flexbox diagram page that many developers keep bookmarked.",
+          "type": "reference",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Grid by Example",
+          "url": "https://gridbyexample.com/",
+          "description": "Rachel Andrew's small, focused grid examples.",
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "An Interactive Guide to CSS Container Queries",
+          "url": "https://ishadeed.com/article/css-container-query-guide/",
+          "description": "Shows when container queries beat media queries, with live examples.",
+          "type": "article",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "1-Line Layouts",
+          "url": "https://1linelayouts.com/",
+          "description": "Ten layouts that need only one main line of CSS.",
+          "type": "reference",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Anchoreum",
+          "url": "https://anchoreum.com/",
+          "description": "A game for learning CSS anchor positioning.",
+          "type": "practice",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "Motion and effects",
+      "resources": [
+        {
+          "name": "Scroll-Driven Animations",
+          "url": "https://scroll-driven-animations.style/",
+          "description": "Demos and tools for animations tied to scroll position, in pure CSS.",
+          "type": "reference",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Animations on the Web",
+          "url": "https://animations.dev/",
+          "description": "Emil Kowalski's course on motion that feels right in interfaces.",
+          "type": "course",
+          "level": "intermediate",
+          "price": "paid",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Easing Functions Cheat Sheet",
+          "url": "https://easings.net/",
+          "description": "Compares easing curves and gives you the CSS.",
+          "type": "reference",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "An Interactive Guide to CSS Transitions",
+          "url": "https://www.joshwcomeau.com/animation/css-transitions/",
+          "description": "Covers timing, performance and hover details for transitions.",
+          "type": "article",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "View Transitions Demos",
+          "url": "https://view-transitions.chrome.dev/",
+          "description": "Working examples of animated page and state changes.",
+          "type": "reference",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Linear Easing Generator",
+          "url": "https://linear-easing-generator.netlify.app/",
+          "description": "Turns spring and bounce functions into CSS linear() easing.",
+          "type": "tool",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "Frameworks and libraries",
+      "resources": [
+        {
+          "name": "Tailwind CSS",
+          "url": "https://tailwindcss.com/",
+          "description": "A utility-first framework, and the default choice for many current UI libraries.",
+          "chooseWhen": "You start a new app and want styles next to the markup.",
+          "compareWith": ["vanilla-extract", "Panda CSS"],
+          "type": "library",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26",
+          "pick": true
+        },
+        {
+          "name": "vanilla-extract",
+          "url": "https://vanilla-extract.style/",
+          "description": "Type-safe styles written in TypeScript and compiled to static CSS.",
+          "chooseWhen": "You prefer typed styles in separate files with no runtime cost.",
+          "compareWith": ["Tailwind CSS", "Panda CSS"],
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Panda CSS",
+          "url": "https://panda-css.com/",
+          "description": "CSS-in-JS syntax with build-time output and typed design tokens.",
+          "chooseWhen": "You like the CSS-in-JS syntax but want the CSS generated at build time.",
+          "compareWith": ["Tailwind CSS", "vanilla-extract"],
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2023-07-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "StyleX",
+          "url": "https://stylexjs.com/",
+          "description": "Meta's compiled styling system for large component codebases.",
+          "type": "library",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Sass",
+          "url": "https://sass-lang.com/",
+          "description": "The most established CSS preprocessor, still useful in existing codebases.",
+          "chooseWhen": "You maintain an existing stylesheet codebase that already uses it.",
+          "compareWith": ["Tailwind CSS"],
+          "type": "library",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2021-08-22",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Open Props",
+          "url": "https://open-props.style/",
+          "description": "Ready-made custom properties for spacing, color, shadows and motion.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "UnoCSS",
+          "url": "https://unocss.dev/",
+          "description": "An instant, highly customizable atomic CSS engine.",
+          "chooseWhen": "You want utility classes with your own rules and presets.",
+          "compareWith": ["Tailwind CSS"],
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "styled-components",
+          "url": "https://styled-components.com/",
+          "description": "A long-standing CSS-in-JS library that also supports Server Components.",
+          "chooseWhen": "You maintain a codebase that already uses it.",
+          "compareWith": ["vanilla-extract", "Panda CSS"],
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2021-09-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Lightning CSS",
+          "url": "https://lightningcss.dev/",
+          "description": "A fast CSS parser, transformer and minifier.",
+          "type": "tool",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "PostCSS",
+          "url": "https://postcss.org/",
+          "description": "Transforms CSS with plugins, and sits under many other tools.",
+          "type": "tool",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Bootstrap",
+          "url": "https://getbootstrap.com/",
+          "description": "A complete, familiar toolkit for sites that need to exist quickly.",
+          "type": "library",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Pico CSS",
+          "url": "https://picocss.com/",
+          "description": "Styles plain semantic HTML with almost no classes.",
+          "type": "library",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "daisyUI",
+          "url": "https://daisyui.com/",
+          "description": "Component class names on top of Tailwind CSS, for any framework.",
+          "chooseWhen": "You use Tailwind CSS and want ready-made component classes.",
+          "compareWith": ["Bootstrap", "Pico CSS"],
+          "type": "library",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Class Variance Authority",
+          "url": "https://cva.style/",
+          "description": "Defines typed component variants for class-based styling.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "Generators",
+      "resources": [
+        {
+          "name": "box-shadow.dev",
+          "url": "https://box-shadow.dev/",
+          "description": "Builds layered box shadows with a live preview.",
+          "type": "tool",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2021-10-09",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Fancy Border Radius",
+          "url": "https://9elements.github.io/fancy-border-radius/",
+          "description": "Creates organic shapes with eight-value border radius.",
+          "type": "tool",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2021-10-09",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Easing Gradients",
+          "url": "https://larsenwork.com/easing-gradients/",
+          "description": "Makes gradients with smooth transitions instead of hard linear edges.",
+          "type": "tool",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2021-10-09",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Get Waves",
+          "url": "https://getwaves.io/",
+          "description": "Generates SVG waves for section dividers.",
+          "type": "tool",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2021-10-09",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Haikei",
+          "url": "https://haikei.app/",
+          "description": "Generates SVG blobs, waves and backgrounds.",
+          "type": "tool",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2023-01-25",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "fffuel",
+          "url": "https://fffuel.co/",
+          "description": "A set of SVG generators for patterns, textures and gradients.",
+          "type": "tool",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2023-08-21",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Scrollbar.app",
+          "url": "https://scrollbar.app/",
+          "description": "Styles custom scrollbars and exports the CSS.",
+          "type": "tool",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2023-12-23",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "CSS Gradient",
+          "url": "https://cssgradient.io/",
+          "description": "A straightforward gradient editor that outputs CSS.",
+          "type": "tool",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2021-08-20",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "CSS Tip",
+          "url": "https://css-tip.com/",
+          "description": "Temani Afif's compact tricks for shapes, borders and modern layouts.",
+          "type": "blog",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "CSS Shapes",
+          "url": "https://css-shape.com/",
+          "description": "A large set of shapes, each made with one element and ready to copy.",
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "CSS Loaders",
+          "url": "https://css-loaders.com/",
+          "description": "A very large set of single-element loading animations by Temani Afif.",
+          "type": "reference",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "Practice",
+      "resources": [
+        {
+          "name": "Flexbox Froggy",
+          "url": "https://flexboxfroggy.com/",
+          "description": "Learn flexbox by moving frogs to their lily pads.",
+          "type": "practice",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2021-09-09",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "CSS Grid Garden",
+          "url": "https://cssgridgarden.com/",
+          "description": "Learn grid by watering a carrot garden.",
+          "type": "practice",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2021-09-09",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Knights of the Flexbox Table",
+          "url": "https://knightsoftheflexboxtable.com/",
+          "description": "A dungeon game that teaches flexbox with Tailwind classes.",
+          "type": "practice",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2021-09-09",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "CSS Diner",
+          "url": "https://cssdiner.com/",
+          "description": "Practice selectors by picking plates off a table.",
+          "type": "practice",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "CSSBattle",
+          "url": "https://cssbattle.dev/",
+          "description": "Recreate target images with as little CSS as possible.",
+          "type": "practice",
+          "level": "advanced",
+          "price": "freemium",
+          "addedAt": "2021-08-21",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "CodePen",
+          "url": "https://codepen.io/",
+          "description": "The place to try a CSS idea and study how others solved it.",
+          "type": "tool",
+          "level": "all",
+          "price": "freemium",
+          "addedAt": "2026-12-26"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,391 @@
+{
+  "title": "AI",
+  "description": "Coding agents, and tools for building AI features.",
+  "groups": [
+    {
+      "title": "Coding assistants",
+      "resources": [
+        {
+          "name": "Claude Code",
+          "url": "https://code.claude.com/docs",
+          "description": "Anthropic's coding agent for the terminal, IDE and web.",
+          "type": "tool",
+          "level": "intermediate",
+          "price": "paid",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Cursor",
+          "url": "https://cursor.com/",
+          "description": "A code editor built around AI editing and agents.",
+          "type": "tool",
+          "level": "all",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "GitHub Copilot",
+          "url": "https://github.com/features/copilot",
+          "description": "AI completion, chat and agents inside common editors and GitHub.",
+          "type": "tool",
+          "level": "all",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Codex",
+          "url": "https://openai.com/codex/",
+          "description": "OpenAI's coding agent for the terminal, IDE and cloud.",
+          "type": "tool",
+          "level": "intermediate",
+          "price": "paid",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "v0",
+          "url": "https://v0.app/",
+          "description": "Vercel's generator for React interfaces from a prompt.",
+          "type": "tool",
+          "level": "all",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "OpenCode",
+          "url": "https://opencode.ai/",
+          "description": "An open source terminal coding agent that works with many model providers.",
+          "chooseWhen": "You want an open source agent and a choice of models.",
+          "compareWith": ["Claude Code", "Codex"],
+          "type": "tool",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Zed",
+          "url": "https://zed.dev/",
+          "description": "A fast editor with built-in AI and collaboration.",
+          "type": "tool",
+          "level": "all",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Cline",
+          "url": "https://cline.bot/",
+          "description": "An open source coding agent for VS Code and other editors.",
+          "type": "tool",
+          "level": "intermediate",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Bolt",
+          "url": "https://bolt.new/",
+          "description": "Builds and runs web apps in the browser from a prompt.",
+          "type": "tool",
+          "level": "beginner",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Aider",
+          "url": "https://aider.chat/",
+          "description": "An open source command line tool that edits code and commits each change.",
+          "type": "tool",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "Working with agents",
+      "resources": [
+        {
+          "name": "AGENTS.md",
+          "url": "https://agents.md/",
+          "description": "An open format for giving coding agents project instructions.",
+          "chooseWhen": "You want coding agents to follow your project's conventions.",
+          "compareWith": ["Model Context Protocol"],
+          "type": "reference",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26",
+          "pick": true
+        },
+        {
+          "name": "Model Context Protocol",
+          "url": "https://modelcontextprotocol.io/",
+          "description": "The open standard for connecting AI tools to data and services.",
+          "type": "docs",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Context7",
+          "url": "https://context7.com/",
+          "description": "Gives coding agents current library docs instead of outdated training data.",
+          "type": "tool",
+          "level": "all",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Playwright MCP",
+          "url": "https://github.com/microsoft/playwright-mcp",
+          "description": "Lets an agent open and check your app in a real browser.",
+          "type": "tool",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Chrome DevTools MCP",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "description": "Lets an agent inspect performance, network and console in Chrome.",
+          "type": "tool",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Elevate",
+          "url": "https://addyo.substack.com/",
+          "description": "Addy Osmani on engineering practice, including working with AI.",
+          "type": "newsletter",
+          "level": "intermediate",
+          "price": "freemium",
+          "addedAt": "2025-02-21",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/",
+          "description": "Careful, hands-on notes about what language models can and cannot do.",
+          "type": "blog",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Prompt Engineering Guide",
+          "url": "https://www.promptingguide.ai/",
+          "description": "An overview of prompting techniques with examples.",
+          "type": "reference",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "skills.sh",
+          "url": "https://www.skills.sh/",
+          "description": "A directory of reusable skills for coding agents.",
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Agent Skills",
+          "url": "https://agentskills.io/",
+          "description": "The open format for packaging instructions that agents load when needed.",
+          "type": "docs",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Building Effective Agents",
+          "url": "https://www.anthropic.com/research/building-effective-agents",
+          "description": "Simple patterns for agents, and when you do not need one.",
+          "type": "article",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "agent-browser",
+          "url": "https://github.com/vercel-labs/agent-browser",
+          "description": "A command line browser made for AI agents.",
+          "type": "tool",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "Build AI features",
+      "resources": [
+        {
+          "name": "AI SDK",
+          "url": "https://ai-sdk.dev/",
+          "description": "A TypeScript toolkit for streaming chat, tools and structured output across model providers.",
+          "chooseWhen": "You add chat, structured output or tools to a TypeScript app.",
+          "compareWith": ["Transformers.js"],
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26",
+          "pick": true
+        },
+        {
+          "name": "Learn AI",
+          "url": "https://web.dev/learn/ai",
+          "description": "An introduction to AI for web developers.",
+          "type": "course",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Built-in AI in Chrome",
+          "url": "https://developer.chrome.com/docs/ai/built-in",
+          "description": "Browser APIs that run models on the user's device.",
+          "type": "docs",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Transformers.js",
+          "url": "https://huggingface.co/docs/transformers.js",
+          "description": "Runs machine learning models in the browser with no server.",
+          "chooseWhen": "The model must run on the user's device, without a server.",
+          "compareWith": ["AI SDK", "Built-in AI in Chrome"],
+          "type": "library",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "AI Elements",
+          "url": "https://elements.ai-sdk.dev/",
+          "description": "React components for chat, reasoning and tool output, built on shadcn/ui.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "assistant-ui",
+          "url": "https://www.assistant-ui.com/",
+          "description": "React building blocks for AI chat interfaces.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "CopilotKit",
+          "url": "https://www.copilotkit.ai/",
+          "description": "Adds in-app assistants that can read state and take actions.",
+          "type": "library",
+          "level": "advanced",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Mastra",
+          "url": "https://mastra.ai/",
+          "description": "A TypeScript framework for agents, workflows and evaluation.",
+          "type": "library",
+          "level": "advanced",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Claude API Docs",
+          "url": "https://platform.claude.com/docs/en/home",
+          "description": "Reference and guides for building with Claude.",
+          "type": "docs",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "OpenAI API Docs",
+          "url": "https://developers.openai.com/api/docs",
+          "description": "Reference and guides for OpenAI's models.",
+          "type": "docs",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "WebLLM",
+          "url": "https://github.com/mlc-ai/web-llm",
+          "description": "Runs language models in the browser with WebGPU.",
+          "type": "library",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Ollama",
+          "url": "https://ollama.com/",
+          "description": "Runs open models on your own computer.",
+          "type": "tool",
+          "level": "intermediate",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Shape of AI",
+          "url": "https://www.shapeof.ai/",
+          "description": "A catalog of interface patterns for AI products.",
+          "type": "reference",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "People + AI Guidebook",
+          "url": "https://pair.withgoogle.com/guidebook/",
+          "description": "Google's guidance on designing AI features people can trust.",
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    }
+  ]
+}

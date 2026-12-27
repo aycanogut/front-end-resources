@@ -1,0 +1,974 @@
+{
+  "title": "Frameworks",
+  "description": "React, its alternatives, and the libraries you build apps with.",
+  "groups": [
+    {
+      "title": "React",
+      "resources": [
+        {
+          "name": "React Docs",
+          "url": "https://react.dev/",
+          "description": "The official docs, with interactive examples and a strong section on thinking in React.",
+          "chooseWhen": "You are learning React, or your knowledge predates hooks and Server Components.",
+          "compareWith": ["Overreacted"],
+          "type": "docs",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2023-04-18",
+          "checkedAt": "2026-12-26",
+          "pick": true
+        },
+        {
+          "name": "Overreacted",
+          "url": "https://overreacted.io/",
+          "description": "Dan Abramov's essays on how React works and why.",
+          "type": "blog",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2021-09-17",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "A Complete Guide to useEffect",
+          "url": "https://overreacted.io/a-complete-guide-to-useeffect/",
+          "description": "Still the clearest explanation of how effects and renders relate.",
+          "type": "article",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2022-05-21",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Build Your Own React",
+          "url": "https://pomb.us/build-your-own-react/",
+          "description": "Rebuild React step by step to understand fibers, reconciliation and hooks.",
+          "type": "article",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2024-10-25",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "useHooks",
+          "url": "https://usehooks.com/",
+          "description": "A small library of modern, server-safe React hooks.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2023-08-03",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "usehooks-ts",
+          "url": "https://usehooks-ts.com/",
+          "description": "Typed, tree-shakable hooks for common browser and state needs.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "React Libraries by Robin Wieruch",
+          "url": "https://www.robinwieruch.de/react-libraries/",
+          "description": "A yearly overview of which libraries fit which job in a React app.",
+          "type": "article",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2023-02-23",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "The Joy of React",
+          "url": "https://www.joyofreact.com/",
+          "description": "Josh Comeau's interactive course for building a solid mental model of React.",
+          "type": "course",
+          "level": "intermediate",
+          "price": "paid",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "react.gg",
+          "url": "https://react.gg/",
+          "description": "An interactive course that builds a mental model of React first.",
+          "type": "course",
+          "level": "beginner",
+          "price": "paid",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Epic React",
+          "url": "https://www.epicreact.dev/",
+          "description": "Kent C. Dodds' workshop series, built around exercises.",
+          "type": "course",
+          "level": "intermediate",
+          "price": "paid",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "TkDodo's Blog",
+          "url": "https://tkdodo.eu/blog",
+          "description": "A TanStack Query maintainer on React, data fetching and TypeScript.",
+          "type": "blog",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "React Scan",
+          "url": "https://react-scan.com/",
+          "description": "Highlights components that render more than they should.",
+          "type": "tool",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Developer Way",
+          "url": "https://www.developerway.com/",
+          "description": "Nadia Makarevich's deep dives into React performance and re-renders.",
+          "type": "blog",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Bulletproof React",
+          "url": "https://github.com/alan2207/bulletproof-react",
+          "description": "A reference architecture for structuring production React apps.",
+          "type": "reference",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "A Visual Guide to React Rendering",
+          "url": "https://alexsidorenko.com/blog/react-render-cheat-sheet",
+          "description": "Animations that show exactly when and why components re-render.",
+          "type": "article",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "App frameworks",
+      "resources": [
+        {
+          "name": "Next.js",
+          "url": "https://nextjs.org/",
+          "description": "The most widely used full-stack React framework.",
+          "chooseWhen": "You want a full-stack React app with the widest ecosystem.",
+          "compareWith": ["React Router", "TanStack Start", "Astro"],
+          "type": "library",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2021-11-24",
+          "checkedAt": "2026-12-26",
+          "pick": true
+        },
+        {
+          "name": "React Router",
+          "url": "https://reactrouter.com/",
+          "description": "A router that can also run as a full framework, and the successor to Remix v2.",
+          "chooseWhen": "You want a lighter framework, or you are coming from Remix v2.",
+          "compareWith": ["Next.js", "TanStack Start"],
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "TanStack Start",
+          "url": "https://tanstack.com/start",
+          "description": "A type-safe full-stack React framework built on TanStack Router and Vite.",
+          "chooseWhen": "End-to-end type safety matters more to you than ecosystem size.",
+          "compareWith": ["Next.js", "React Router"],
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Astro",
+          "url": "https://astro.build/",
+          "description": "Ships little JavaScript by default, which suits content-heavy sites.",
+          "chooseWhen": "The site is mostly content and needs little client-side JavaScript.",
+          "compareWith": ["Next.js"],
+          "type": "library",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Learn Next.js",
+          "url": "https://nextjs.org/learn",
+          "description": "The official course, which builds a full dashboard step by step.",
+          "type": "course",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2024-10-01",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Expo",
+          "url": "https://expo.dev/",
+          "description": "The usual starting point for building native apps with React.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Eleventy",
+          "url": "https://www.11ty.dev/",
+          "description": "A flexible static site generator that ships no client JavaScript by default.",
+          "type": "tool",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Hono",
+          "url": "https://hono.dev/",
+          "description": "A small web framework for APIs that runs on every major JavaScript runtime.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "Vue, Svelte, Angular and more",
+      "resources": [
+        {
+          "name": "Vue",
+          "url": "https://vuejs.org/",
+          "description": "An approachable framework with excellent official documentation.",
+          "type": "docs",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Nuxt",
+          "url": "https://nuxt.com/",
+          "description": "The full-stack framework for Vue.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Svelte",
+          "url": "https://svelte.dev/",
+          "description": "A compiler-based framework with an interactive tutorial, plus SvelteKit for full apps.",
+          "type": "docs",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2022-12-30",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Angular",
+          "url": "https://angular.dev/",
+          "description": "The official docs and playground for Angular.",
+          "type": "docs",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Solid",
+          "url": "https://www.solidjs.com/",
+          "description": "Fine-grained reactivity with JSX and no virtual DOM.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Lit",
+          "url": "https://lit.dev/",
+          "description": "A small library for building standard web components.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "htmx",
+          "url": "https://htmx.org/",
+          "description": "Adds dynamic behavior through HTML attributes, for server-rendered apps.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Preact",
+          "url": "https://preactjs.com/",
+          "description": "A very small alternative with an API close to React's.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Qwik",
+          "url": "https://qwik.dev/",
+          "description": "Resumes on the client instead of hydrating, to keep startup work low.",
+          "type": "library",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Alpine.js",
+          "url": "https://alpinejs.dev/",
+          "description": "Adds small interactions directly in server-rendered HTML.",
+          "type": "library",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "VueUse",
+          "url": "https://vueuse.org/",
+          "description": "A broad collection of Vue composition utilities.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Pinia",
+          "url": "https://pinia.vuejs.org/",
+          "description": "The official store library for Vue.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Component Party",
+          "url": "https://component-party.dev/",
+          "description": "Shows the same component code in many frameworks side by side.",
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Svelte Tutorial",
+          "url": "https://svelte.dev/tutorial",
+          "description": "Teaches Svelte and SvelteKit through exercises in the browser.",
+          "type": "course",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "State and data",
+      "resources": [
+        {
+          "name": "TanStack Query",
+          "url": "https://tanstack.com/query/latest",
+          "description": "Handles fetching, caching and syncing server data so you do not have to store it by hand.",
+          "chooseWhen": "Client components fetch, cache and refresh data from an API.",
+          "compareWith": ["Redux Toolkit"],
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26",
+          "pick": true
+        },
+        {
+          "name": "Zustand",
+          "url": "https://zustand.docs.pmnd.rs/",
+          "description": "Small, hook-based client state with almost no setup.",
+          "chooseWhen": "Several distant components share client state.",
+          "compareWith": ["Jotai", "Redux Toolkit"],
+          "type": "library",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Jotai",
+          "url": "https://jotai.org/",
+          "description": "Atomic state for React, a good landing place for former Recoil users.",
+          "chooseWhen": "Your state is made of many small, interdependent values.",
+          "compareWith": ["Zustand"],
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2022-09-20",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Redux Toolkit",
+          "url": "https://redux.js.org/toolkit/",
+          "description": "The official way to write Redux, best for large apps with complex shared state.",
+          "chooseWhen": "A large team needs strict conventions and detailed debugging tools.",
+          "compareWith": ["Zustand", "TanStack Query"],
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Zod",
+          "url": "https://zod.dev/",
+          "description": "Schema validation that also gives you TypeScript types.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "React Hook Form",
+          "url": "https://react-hook-form.com/",
+          "description": "Form handling with few re-renders and good validation support.",
+          "chooseWhen": "You have large forms or need schema validation.",
+          "compareWith": ["Zod"],
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2021-10-07",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "TanStack Table",
+          "url": "https://tanstack.com/table/latest",
+          "description": "Headless logic for tables and data grids.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "SWR",
+          "url": "https://vercel.com/oss/swr",
+          "description": "A small data fetching hook with caching and revalidation.",
+          "chooseWhen": "You want simple client fetching with very little setup.",
+          "compareWith": ["TanStack Query"],
+          "type": "library",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "XState",
+          "url": "https://xstate.js.org/",
+          "description": "State machines for flows that are too complex for booleans.",
+          "chooseWhen": "A flow has many states and the booleans no longer make sense.",
+          "compareWith": ["Zustand"],
+          "type": "library",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "tRPC",
+          "url": "https://trpc.io/",
+          "description": "End-to-end typed APIs between a TypeScript server and client.",
+          "type": "library",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "nuqs",
+          "url": "https://nuqs.dev/",
+          "description": "Typed URL search params that behave like React state.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Immer",
+          "url": "https://immerjs.github.io/immer/",
+          "description": "Lets you write immutable updates as simple mutations.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Valibot",
+          "url": "https://valibot.dev/",
+          "description": "A modular, tree-shakable alternative to Zod.",
+          "chooseWhen": "Bundle size matters and you validate on the client.",
+          "compareWith": ["Zod"],
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "TanStack Form",
+          "url": "https://tanstack.com/form/latest",
+          "description": "Typed, headless form state for several frameworks.",
+          "chooseWhen": "Type safety across a complex form matters more than a small API.",
+          "compareWith": ["React Hook Form"],
+          "type": "library",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "TanStack Router",
+          "url": "https://tanstack.com/router/latest",
+          "description": "Client-side routing with typed paths and search params.",
+          "chooseWhen": "You build a client-side app and want typed routes.",
+          "compareWith": ["React Router", "TanStack Start"],
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "TanStack Virtual",
+          "url": "https://tanstack.com/virtual/latest",
+          "description": "Renders only the visible part of very long lists.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "date-fns",
+          "url": "https://date-fns.org/",
+          "description": "Small, pure functions for working with dates.",
+          "type": "library",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Temporal Documentation",
+          "url": "https://tc39.es/proposal-temporal/docs/",
+          "description": "The modern date and time API for JavaScript, explained with examples.",
+          "type": "docs",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "Component libraries",
+      "resources": [
+        {
+          "name": "shadcn/ui",
+          "url": "https://ui.shadcn.com/",
+          "description": "Accessible components you copy into your project and own.",
+          "chooseWhen": "You want an accessible starting point and full control of the code.",
+          "compareWith": ["Mantine", "Radix Primitives"],
+          "type": "library",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2024-09-26",
+          "checkedAt": "2026-12-26",
+          "pick": true
+        },
+        {
+          "name": "Radix Primitives",
+          "url": "https://www.radix-ui.com/primitives",
+          "description": "Unstyled, accessible building blocks for dialogs, menus and more.",
+          "chooseWhen": "You want to style components yourself but not rebuild their behavior.",
+          "compareWith": ["Base UI", "React Aria"],
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2024-09-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Base UI",
+          "url": "https://base-ui.com/",
+          "description": "Unstyled accessible components from people behind Radix, Floating UI and Material UI.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "React Aria",
+          "url": "https://react-aria.adobe.com/",
+          "description": "Adobe's accessible behavior hooks and components with strong internationalization.",
+          "chooseWhen": "You build your own design system and need strong accessibility behavior.",
+          "compareWith": ["Radix Primitives", "Base UI"],
+          "type": "library",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Material UI",
+          "url": "https://mui.com/material-ui/",
+          "description": "A complete Material Design component set for React.",
+          "type": "library",
+          "level": "all",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Mantine",
+          "url": "https://mantine.dev/",
+          "description": "A broad set of React components and hooks with sensible defaults.",
+          "chooseWhen": "You want many finished components maintained as a dependency.",
+          "compareWith": ["shadcn/ui", "Material UI"],
+          "type": "library",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2022-06-17",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Chakra UI",
+          "url": "https://chakra-ui.com/",
+          "description": "A themeable React component system with style props.",
+          "type": "library",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2022-06-17",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Ant Design",
+          "url": "https://ant.design/",
+          "description": "An enterprise-focused component library, strong on tables and forms.",
+          "type": "library",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2022-06-17",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Headless UI",
+          "url": "https://headlessui.com/",
+          "description": "Unstyled components for React and Vue from the Tailwind team.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Magic UI",
+          "url": "https://magicui.design/",
+          "description": "Animated components for landing pages that pair with shadcn/ui.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "freemium",
+          "addedAt": "2024-09-25",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Ark UI",
+          "url": "https://ark-ui.com/",
+          "description": "Headless components for React, Vue, Solid and Svelte.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "HeroUI",
+          "url": "https://heroui.com/",
+          "description": "Styled React components built on Tailwind CSS and React Aria.",
+          "chooseWhen": "You want polished components as a dependency, on Tailwind CSS.",
+          "compareWith": ["shadcn/ui", "Mantine"],
+          "type": "library",
+          "level": "all",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Floating UI",
+          "url": "https://floating-ui.com/",
+          "description": "Positions tooltips, popovers and dropdowns reliably.",
+          "type": "library",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "cmdk",
+          "url": "https://github.com/dip/cmdk",
+          "description": "An accessible command menu component for React.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Sonner",
+          "url": "https://sonner.emilkowal.ski/",
+          "description": "A simple, well-animated toast component for React.",
+          "type": "library",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "dnd kit",
+          "url": "https://dndkit.com/",
+          "description": "A modern drag-and-drop toolkit with accessibility support.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Embla Carousel",
+          "url": "https://www.embla-carousel.com/",
+          "description": "A lightweight carousel base for several frameworks.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Web Awesome",
+          "url": "https://webawesome.com/",
+          "description": "Web components that work in any framework, from the Shoelace and Font Awesome team.",
+          "type": "library",
+          "level": "all",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "Animation and graphics",
+      "resources": [
+        {
+          "name": "Motion",
+          "url": "https://motion.dev/",
+          "description": "The animation library formerly known as Framer Motion, for React, Vue and plain JavaScript.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "GSAP",
+          "url": "https://gsap.com/",
+          "description": "A mature animation engine for timelines and scroll-driven work.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Three.js",
+          "url": "https://threejs.org/",
+          "description": "The standard library for 3D in the browser.",
+          "type": "library",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "D3",
+          "url": "https://d3js.org/",
+          "description": "Low-level building blocks for custom data visualizations.",
+          "type": "library",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Three.js Journey",
+          "url": "https://threejs-journey.com/",
+          "description": "Bruno Simon's thorough course on 3D for the web.",
+          "type": "course",
+          "level": "intermediate",
+          "price": "paid",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "React Three Fiber",
+          "url": "https://r3f.docs.pmnd.rs/",
+          "description": "Describes Three.js scenes as React components.",
+          "type": "library",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Recharts",
+          "url": "https://recharts.github.io/",
+          "description": "Composable charts for React, good for ordinary dashboards.",
+          "type": "library",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Observable Plot",
+          "url": "https://observablehq.com/plot/",
+          "description": "Concise charts for exploring data, from the D3 team.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26"
+        },
+        {
+          "name": "AutoAnimate",
+          "url": "https://auto-animate.formkit.com/",
+          "description": "Adds list and layout transitions with one line.",
+          "type": "library",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "The Book of Shaders",
+          "url": "https://thebookofshaders.com/",
+          "description": "A gentle, visual introduction to fragment shaders.",
+          "type": "book",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Rive",
+          "url": "https://rive.app/",
+          "description": "Designs interactive animations with state machines for the web and apps.",
+          "type": "tool",
+          "level": "intermediate",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "Internationalization",
+      "resources": [
+        {
+          "name": "next-intl",
+          "url": "https://next-intl.dev/",
+          "description": "Translations, formatting and localized routing for Next.js.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "i18next",
+          "url": "https://www.i18next.com/",
+          "description": "A framework-independent translation library with a large plugin ecosystem.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Intl on MDN",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl",
+          "description": "Format dates, numbers and lists natively before adding a dependency.",
+          "type": "docs",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Lingui",
+          "url": "https://lingui.dev/",
+          "description": "Translation tooling that keeps messages readable in the source code.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "FormatJS",
+          "url": "https://formatjs.github.io/",
+          "description": "Home of react-intl and ICU message formatting.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    }
+  ]
+}

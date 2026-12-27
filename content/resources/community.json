@@ -1,0 +1,835 @@
+{
+  "title": "Community",
+  "description": "Newsletters, blogs, podcasts and places to ask.",
+  "groups": [
+    {
+      "title": "Newsletters",
+      "resources": [
+        {
+          "name": "Frontend Focus",
+          "url": "https://frontendfoc.us/",
+          "description": "A weekly roundup of front-end news and articles.",
+          "type": "newsletter",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2021-10-11",
+          "checkedAt": "2026-12-26",
+          "pick": true
+        },
+        {
+          "name": "JavaScript Weekly",
+          "url": "https://javascriptweekly.com/",
+          "description": "A weekly roundup of JavaScript news and releases.",
+          "type": "newsletter",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2021-10-11",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "React Status",
+          "url": "https://react.statuscode.com/",
+          "description": "A weekly roundup for React and React Native.",
+          "type": "newsletter",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "CSS Weekly",
+          "url": "https://css-weekly.com/",
+          "description": "Curated CSS articles, tools and demos.",
+          "type": "newsletter",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2021-10-11",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Bytes",
+          "url": "https://bytes.dev/",
+          "description": "JavaScript news with a sense of humor.",
+          "type": "newsletter",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2024-09-17",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Web Weekly",
+          "url": "https://webweekly.email/",
+          "description": "Stefan Judis on web platform news and small discoveries.",
+          "type": "newsletter",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "This Week In React",
+          "url": "https://thisweekinreact.com/",
+          "description": "Detailed weekly coverage of the React ecosystem.",
+          "type": "newsletter",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Smashing Newsletter",
+          "url": "https://www.smashingmagazine.com/the-smashing-newsletter/",
+          "description": "Themed collections of tools and techniques for front-end and UX.",
+          "type": "newsletter",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2021-10-11",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "TLDR Dev",
+          "url": "https://tldr.tech/dev",
+          "description": "A short weekday digest of development and AI news.",
+          "type": "newsletter",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Kevin Powell's Newsletter",
+          "url": "https://www.kevinpowell.co/newsletter/",
+          "description": "A weekly CSS note from Kevin Powell.",
+          "type": "newsletter",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2021-10-11",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Node Weekly",
+          "url": "https://nodeweekly.com/",
+          "description": "A weekly roundup for Node.js.",
+          "type": "newsletter",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "A11y Weekly",
+          "url": "https://a11yweekly.com/",
+          "description": "A weekly dose of web accessibility.",
+          "type": "newsletter",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Web Tools Weekly",
+          "url": "https://webtoolsweekly.com/",
+          "description": "New tools, scripts and libraries for front-end work.",
+          "type": "newsletter",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2021-10-11",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Sidebar",
+          "url": "https://sidebar.io/",
+          "description": "Five design links every day.",
+          "type": "newsletter",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "Blogs",
+      "resources": [
+        {
+          "name": "Josh W. Comeau",
+          "url": "https://www.joshwcomeau.com/",
+          "description": "Interactive articles on CSS, React and animation.",
+          "type": "blog",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2023-08-03",
+          "checkedAt": "2026-12-26",
+          "pick": true
+        },
+        {
+          "name": "web.dev",
+          "url": "https://web.dev/blog",
+          "description": "Web platform updates and guidance from the Chrome team.",
+          "type": "blog",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Smashing Magazine",
+          "url": "https://www.smashingmagazine.com/",
+          "description": "Long-form articles on CSS, UX, accessibility and performance.",
+          "type": "blog",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Kent C. Dodds",
+          "url": "https://kentcdodds.com/blog",
+          "description": "React, testing and career articles.",
+          "type": "blog",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2021-10-05",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Piccalilli",
+          "url": "https://piccalil.li/",
+          "description": "Practical front-end writing and courses from Andy Bell and guests.",
+          "type": "blog",
+          "level": "intermediate",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Una Kravets",
+          "url": "https://una.im/",
+          "description": "New CSS and UI features from a Chrome developer relations lead.",
+          "type": "blog",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2021-08-19",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Chrome for Developers Blog",
+          "url": "https://developer.chrome.com/blog",
+          "description": "New Chrome features and platform changes from the team.",
+          "type": "blog",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "React Blog",
+          "url": "https://react.dev/blog",
+          "description": "Official releases and direction for React.",
+          "type": "blog",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "TypeScript Blog",
+          "url": "https://devblogs.microsoft.com/typescript/",
+          "description": "Release notes with thorough explanations of new features.",
+          "type": "blog",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Chris Coyier",
+          "url": "https://chriscoyier.net/",
+          "description": "Frequent notes on front-end from the founder of CSS-Tricks and CodePen.",
+          "type": "blog",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Jeremy Keith",
+          "url": "https://adactio.com/journal",
+          "description": "Thoughtful writing on resilient, standards-based websites.",
+          "type": "blog",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Dave Rupert",
+          "url": "https://daverupert.com/",
+          "description": "Honest posts on web components, CSS and working on the web.",
+          "type": "blog",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Robin Wieruch",
+          "url": "https://www.robinwieruch.de/blog/",
+          "description": "Practical React and full-stack tutorials.",
+          "type": "blog",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2024-10-17",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Web Dev Simplified Blog",
+          "url": "https://blog.webdevsimplified.com/",
+          "description": "Clear articles on JavaScript, React and CSS.",
+          "type": "blog",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2021-09-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Lee Robinson",
+          "url": "https://leerob.com/",
+          "description": "Notes on Next.js, tools and developer experience.",
+          "type": "blog",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Master.dev Blog",
+          "url": "https://blog.master.dev/",
+          "description": "Frequent, practical front-end articles, formerly the Frontend Masters blog.",
+          "type": "blog",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Eric Bailey",
+          "url": "https://ericwbailey.website/",
+          "description": "Accessibility and the people side of building for the web.",
+          "type": "blog",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Maggie Appleton",
+          "url": "https://maggieappleton.com/",
+          "description": "Illustrated essays on programming, design and AI.",
+          "type": "blog",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Bartosz Ciechanowski",
+          "url": "https://ciechanow.ski/",
+          "description": "Extraordinary interactive explanations, and a high bar for web articles.",
+          "type": "blog",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "Podcasts",
+      "resources": [
+        {
+          "name": "Syntax",
+          "url": "https://syntax.fm/",
+          "description": "Wes Bos, Scott Tolinski and CJ Reynolds on everyday web development.",
+          "type": "podcast",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2021-10-14",
+          "checkedAt": "2026-12-26",
+          "pick": true
+        },
+        {
+          "name": "ShopTalk",
+          "url": "https://shoptalkshow.com/",
+          "description": "Chris Coyier and Dave Rupert on building websites.",
+          "type": "podcast",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2022-07-24",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "The CSS Podcast",
+          "url": "https://thecsspodcast.libsyn.com/",
+          "description": "Short episodes from the Chrome team on one CSS topic at a time.",
+          "type": "podcast",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2021-10-14",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "The Changelog",
+          "url": "https://changelog.com/podcast",
+          "description": "Interviews about open source and software.",
+          "type": "podcast",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "PodRocket",
+          "url": "https://podrocket.logrocket.com/",
+          "description": "Conversations with framework and library authors.",
+          "type": "podcast",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Front End Happy Hour",
+          "url": "https://www.frontendhappyhour.com/",
+          "description": "Engineers talk about front-end work and careers.",
+          "type": "podcast",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2021-10-14",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Igalia Chats",
+          "url": "https://www.igalia.com/chats/",
+          "description": "Browser engineers on web standards and how they get built.",
+          "type": "podcast",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "YouTube",
+      "resources": [
+        {
+          "name": "Kevin Powell",
+          "url": "https://www.youtube.com/@KevinPowell",
+          "description": "The best channel for getting comfortable with CSS.",
+          "type": "video",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26",
+          "pick": true
+        },
+        {
+          "name": "Fireship",
+          "url": "https://www.youtube.com/@Fireship",
+          "description": "Fast, dense overviews of tools and trends.",
+          "type": "video",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Web Dev Simplified",
+          "url": "https://www.youtube.com/@WebDevSimplified",
+          "description": "Clear explanations of JavaScript, CSS and React concepts.",
+          "type": "video",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Chrome for Developers",
+          "url": "https://www.youtube.com/@ChromeDevs",
+          "description": "New platform and DevTools features from the source.",
+          "type": "video",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Theo",
+          "url": "https://www.youtube.com/@theo",
+          "description": "Opinionated takes on TypeScript, React and the wider ecosystem.",
+          "type": "video",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2023-02-11",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Traversy Media",
+          "url": "https://www.youtube.com/@TraversyMedia",
+          "description": "Practical crash courses and project builds.",
+          "type": "video",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Net Ninja",
+          "url": "https://www.youtube.com/@NetNinja",
+          "description": "Structured tutorial series on many frameworks.",
+          "type": "video",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "freeCodeCamp on YouTube",
+          "url": "https://www.youtube.com/@freecodecamp",
+          "description": "Full-length programming courses, many of them several hours long.",
+          "type": "video",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Hyperplexed",
+          "url": "https://www.youtube.com/@Hyperplexed",
+          "description": "Recreates eye-catching interface effects.",
+          "type": "video",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2023-02-11",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Jack Herrington",
+          "url": "https://www.youtube.com/@jherr",
+          "description": "React, TypeScript and architecture at an advanced level.",
+          "type": "video",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Codevolution",
+          "url": "https://www.youtube.com/@codevolution",
+          "description": "Step-by-step series on React, Next.js and TypeScript.",
+          "type": "video",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "DesignCourse",
+          "url": "https://www.youtube.com/@DesignCourse",
+          "description": "Interface design and front-end, taught together.",
+          "type": "video",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "CodeTV",
+          "url": "https://www.youtube.com/@codetv-dev",
+          "description": "Original shows where professional developers build things together.",
+          "type": "video",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Wes Bos",
+          "url": "https://www.youtube.com/@wesbos",
+          "description": "JavaScript and CSS tips from the co-host of Syntax.",
+          "type": "video",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Coder Coder",
+          "url": "https://www.youtube.com/@TheCoderCoder",
+          "description": "Builds websites from real designs while thinking aloud.",
+          "type": "video",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "CultRepo",
+          "url": "https://www.youtube.com/@cultrepo",
+          "description": "Documentaries about React, Node.js and other open source projects.",
+          "type": "video",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "Places to ask",
+      "resources": [
+        {
+          "name": "Reactiflux",
+          "url": "https://www.reactiflux.com/",
+          "description": "The largest React community on Discord.",
+          "type": "community",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "r/Frontend",
+          "url": "https://www.reddit.com/r/Frontend/",
+          "description": "Front-end discussion and career questions.",
+          "type": "community",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2021-09-12",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "r/webdev",
+          "url": "https://www.reddit.com/r/webdev/",
+          "description": "General web development discussion.",
+          "type": "community",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2021-09-12",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "DEV Community",
+          "url": "https://dev.to/",
+          "description": "An open publishing platform where developers share what they learn.",
+          "type": "community",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2022-12-30",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "r/reactjs",
+          "url": "https://www.reddit.com/r/reactjs/",
+          "description": "React news, questions and discussion.",
+          "type": "community",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "r/css",
+          "url": "https://www.reddit.com/r/css/",
+          "description": "Help and discussion for CSS.",
+          "type": "community",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2021-09-12",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "r/learnjavascript",
+          "url": "https://www.reddit.com/r/learnjavascript/",
+          "description": "A patient place for JavaScript questions.",
+          "type": "community",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2021-09-12",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Stack Overflow",
+          "url": "https://stackoverflow.com/questions",
+          "description": "Still the largest archive of answered programming questions.",
+          "type": "community",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26"
+        },
+        {
+          "name": "Next.js Discord",
+          "url": "https://discord.com/invite/nextjs",
+          "description": "Help from the Next.js community.",
+          "type": "community",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Tailwind CSS Discord",
+          "url": "https://discord.com/invite/tailwindcss",
+          "description": "Help from the Tailwind CSS community.",
+          "type": "community",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/",
+          "description": "Technology news with discussion that is often better than the article.",
+          "type": "community",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "Talks and conferences",
+      "resources": [
+        {
+          "name": "What the Heck Is the Event Loop Anyway?",
+          "url": "https://www.youtube.com/watch?v=8aGhZQkoFbQ",
+          "description": "Philip Roberts' classic explanation of the event loop.",
+          "type": "video",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "React.js: The Documentary",
+          "url": "https://www.youtube.com/watch?v=8pDqJVdNa44",
+          "description": "How React started and why it won.",
+          "type": "video",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2023-02-11",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Learning Functional Programming with JavaScript",
+          "url": "https://www.youtube.com/watch?v=e-5obm1G_FY",
+          "description": "Anjana Vakil makes functional programming feel simple.",
+          "type": "video",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "React Conf",
+          "url": "https://conf.react.dev/",
+          "description": "The official React conference.",
+          "type": "video",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "CSS Day",
+          "url": "https://cssday.nl/",
+          "description": "A conference for CSS specialists.",
+          "type": "video",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "Surveys and state of the web",
+      "resources": [
+        {
+          "name": "State of JavaScript",
+          "url": "https://stateofjs.com/",
+          "description": "The yearly survey of JavaScript usage and satisfaction.",
+          "type": "reference",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26",
+          "pick": true
+        },
+        {
+          "name": "State of CSS",
+          "url": "https://stateofcss.com/",
+          "description": "The yearly survey of CSS features and tools.",
+          "type": "reference",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Web Almanac",
+          "url": "https://almanac.httparchive.org/",
+          "description": "A data-driven report on how the web is actually built.",
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "State of HTML",
+          "url": "https://stateofhtml.com/",
+          "description": "The survey of HTML features and browser APIs.",
+          "type": "reference",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Stack Overflow Developer Survey",
+          "url": "https://survey.stackoverflow.co/",
+          "description": "The yearly picture of what developers use.",
+          "type": "reference",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "State of React",
+          "url": "https://stateofreact.com/",
+          "description": "The survey of React features and libraries.",
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "The WebAIM Million",
+          "url": "https://webaim.org/projects/million/",
+          "description": "A yearly accessibility report on a million home pages.",
+          "type": "reference",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+[
+  {
+    "slug": "react-framework",
+    "question": "Which React framework should I start with?",
+    "pick": "Next.js",
+    "why": "It has the largest ecosystem, first-class Server Components support and the most answers when you get stuck.",
+    "alternatives": [
+      { "name": "React Router", "when": "You want a lighter framework, or you are coming from Remix v2." },
+      { "name": "Astro", "when": "The site is mostly content and needs little client-side JavaScript." }
+    ]
+  },
+  {
+    "slug": "build-tool",
+    "question": "Which build tool should I use without a framework?",
+    "pick": "Vite",
+    "why": "It starts fast, needs little configuration and is the base that many frameworks and test tools already share.",
+    "alternatives": [
+      { "name": "Rspack", "when": "You have a large webpack app and want speed without rewriting the configuration." },
+      { "name": "webpack", "when": "The project already depends on webpack plugins that have no replacement." }
+    ]
+  },
+  {
+    "slug": "styling",
+    "question": "How should I style a new app?",
+    "pick": "Tailwind CSS",
+    "why": "Styles stay next to the markup, output stays small and most current component collections are built on it.",
+    "alternatives": [
+      { "name": "vanilla-extract", "when": "You prefer typed styles in separate files with no runtime cost." },
+      { "name": "Sass", "when": "You maintain an existing stylesheet codebase that already uses it." }
+    ]
+  },
+  {
+    "slug": "component-library",
+    "question": "Which component library should I pick for React?",
+    "pick": "shadcn/ui",
+    "why": "The code lives in your project, so you get an accessible starting point without fighting a library's styling.",
+    "alternatives": [
+      { "name": "Mantine", "when": "You want many finished components maintained as a dependency." },
+      { "name": "React Aria", "when": "You are building your own design system and need strong accessibility behavior." }
+    ]
+  },
+  {
+    "slug": "server-data",
+    "question": "How should I fetch and cache data on the client?",
+    "pick": "TanStack Query",
+    "why": "It handles caching, retries and refetching, which removes most of the state people used to keep in a global store.",
+    "alternatives": [
+      { "name": "Next.js", "when": "Your pages can load data in Server Components and need little client fetching." },
+      { "name": "Redux Toolkit", "when": "You already use Redux. RTK Query covers the same need." }
+    ]
+  },
+  {
+    "slug": "client-state",
+    "question": "Do I need a state management library?",
+    "pick": "Zustand",
+    "why": "Start with React state. When several distant components share client state, Zustand adds it with very little code.",
+    "alternatives": [
+      { "name": "Jotai", "when": "Your state is made of many small, interdependent values." },
+      { "name": "Redux Toolkit", "when": "A large team needs strict conventions and detailed debugging tools." }
+    ]
+  },
+  {
+    "slug": "forms",
+    "question": "How should I handle forms in React?",
+    "pick": "React Hook Form",
+    "why": "It keeps re-renders low and works well with schema validation libraries such as Zod.",
+    "alternatives": [
+      { "name": "Learn Forms", "when": "The form is simple. Native HTML validation and form actions may be enough." },
+      { "name": "React Aria", "when": "You need custom inputs with complete keyboard and screen reader support." }
+    ]
+  },
+  {
+    "slug": "unit-tests",
+    "question": "Which test runner should I use?",
+    "pick": "Vitest",
+    "why": "It understands modern TypeScript and ES modules out of the box, and its API is familiar if you know Jest.",
+    "alternatives": [
+      { "name": "Jest", "when": "The project already has a working Jest setup, or you are testing React Native." },
+      { "name": "Storybook", "when": "You already write stories and want to test components in a real browser." }
+    ]
+  },
+  {
+    "slug": "e2e-tests",
+    "question": "Which tool should I use for end-to-end tests?",
+    "pick": "Playwright",
+    "why": "It covers Chromium, Firefox and WebKit, runs tests in parallel for free and its traces make failures easy to debug.",
+    "alternatives": [
+      { "name": "Cypress", "when": "Your team values its interactive runner or already has a Cypress suite." },
+      { "name": "Chromatic", "when": "You mainly want to catch visual changes in components." }
+    ]
+  },
+  {
+    "slug": "lint-format",
+    "question": "What should I use for linting and formatting?",
+    "pick": "Biome",
+    "why": "One fast tool with one configuration file replaces two for many projects.",
+    "alternatives": [
+      { "name": "ESLint", "when": "You rely on framework-specific or custom rules. Pair it with Prettier." },
+      { "name": "Oxc", "when": "You want a very fast linter, on its own or alongside ESLint." }
+    ]
+  },
+  {
+    "slug": "icons",
+    "question": "Which icon set should I use?",
+    "pick": "Lucide",
+    "why": "It is consistent, open source, tree-shakable and already the default in shadcn/ui.",
+    "alternatives": [
+      { "name": "Phosphor Icons", "when": "You need several weights of the same icon." },
+      { "name": "Simple Icons", "when": "You need brand logos, which general icon sets usually leave out." }
+    ]
+  }
+]

@@ -1,0 +1,440 @@
+{
+  "title": "Career",
+  "description": "Roadmaps, interviews and projects to practice on.",
+  "groups": [
+    {
+      "title": "Roadmaps",
+      "resources": [
+        {
+          "name": "Frontend Roadmap",
+          "url": "https://roadmap.sh/frontend",
+          "description": "A map of what to learn and in which order.",
+          "chooseWhen": "You do not know what to learn next.",
+          "compareWith": ["React Roadmap"],
+          "type": "reference",
+          "level": "beginner",
+          "price": "freemium",
+          "addedAt": "2021-08-21",
+          "checkedAt": "2026-12-26",
+          "pick": true
+        },
+        {
+          "name": "React Roadmap",
+          "url": "https://roadmap.sh/react",
+          "description": "The same approach applied to the React ecosystem.",
+          "type": "reference",
+          "level": "intermediate",
+          "price": "freemium",
+          "addedAt": "2022-06-06",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Front-End Checklist",
+          "url": "https://frontendchecklist.io/",
+          "description": "Everything to check before a site goes live.",
+          "type": "reference",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2021-09-22",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "How To Learn Stuff Quickly",
+          "url": "https://www.joshwcomeau.com/blog/how-to-learn-stuff-quickly/",
+          "description": "Practical advice for getting out of tutorial loops.",
+          "type": "article",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2022-05-20",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "The Front-End Developer's Guide to the Terminal",
+          "url": "https://www.joshwcomeau.com/javascript/terminal-for-js-devs/",
+          "description": "The small set of terminal skills front-end work requires.",
+          "type": "article",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2022-04-21",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Full Stack Roadmap",
+          "url": "https://roadmap.sh/full-stack",
+          "description": "The next step when you want to go beyond the browser.",
+          "type": "reference",
+          "level": "beginner",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "StaffEng",
+          "url": "https://staffeng.com/",
+          "description": "Stories and guides about growing past senior engineer.",
+          "type": "article",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Learn in Public",
+          "url": "https://swyx.io/learn-in-public",
+          "description": "The case for sharing what you learn as you learn it.",
+          "type": "article",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Julia Evans",
+          "url": "https://jvns.ca/",
+          "description": "Curious, clear writing that makes difficult topics approachable.",
+          "type": "blog",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "Courses",
+      "resources": [
+        {
+          "name": "Master.dev",
+          "url": "https://master.dev/",
+          "description": "Workshops by well-known practitioners, formerly Frontend Masters. Strongest above beginner level.",
+          "type": "course",
+          "level": "all",
+          "price": "paid",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Scrimba",
+          "url": "https://scrimba.com/",
+          "description": "Lessons where you edit the teacher's code inside the video.",
+          "type": "course",
+          "level": "beginner",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "egghead",
+          "url": "https://egghead.io/",
+          "description": "Short, focused video lessons.",
+          "type": "course",
+          "level": "intermediate",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Fireship Courses",
+          "url": "https://fireship.dev/",
+          "description": "Interactive courses on React, TypeScript and JavaScript, formerly ui.dev.",
+          "type": "course",
+          "level": "intermediate",
+          "price": "paid",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Codecademy",
+          "url": "https://www.codecademy.com/",
+          "description": "Guided practice in the browser for first steps in code.",
+          "type": "course",
+          "level": "beginner",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "Interviews",
+      "resources": [
+        {
+          "name": "Front End Interview Handbook",
+          "url": "https://www.frontendinterviewhandbook.com/",
+          "description": "Covers every front-end interview format, from quizzes to system design.",
+          "chooseWhen": "You have a front-end interview coming up.",
+          "compareWith": ["Tech Interview Handbook"],
+          "type": "book",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2021-08-19",
+          "checkedAt": "2026-12-26",
+          "pick": true
+        },
+        {
+          "name": "Tech Interview Handbook",
+          "url": "https://www.techinterviewhandbook.org/",
+          "description": "Resumes, coding interviews and negotiation in one place.",
+          "type": "book",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2021-10-07",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Front-end Developer Interview Questions",
+          "url": "https://github.com/h5bp/Front-end-Developer-Interview-Questions",
+          "description": "Open-ended questions for candidates and interviewers.",
+          "type": "reference",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2021-10-05",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "React Interview Questions",
+          "url": "https://github.com/sudheerj/reactjs-interview-questions",
+          "description": "A long list of React questions with answers.",
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2021-10-05",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "JavaScript Code Challenges",
+          "url": "https://github.com/sadanandpai/javascript-code-challenges",
+          "description": "Utility functions and patterns that interviewers often ask for.",
+          "type": "practice",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2021-10-13",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "GreatFrontEnd",
+          "url": "https://www.greatfrontend.com/",
+          "description": "Front-end interview questions with a built-in editor and solutions.",
+          "chooseWhen": "You want to practice front-end interviews in a real editor.",
+          "compareWith": ["BFE.dev"],
+          "type": "practice",
+          "level": "intermediate",
+          "price": "freemium",
+          "addedAt": "2026-12-26"
+        },
+        {
+          "name": "BFE.dev",
+          "url": "https://bigfrontend.dev/",
+          "description": "Coding, quiz and system design questions for front-end roles.",
+          "type": "practice",
+          "level": "intermediate",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Front End System Design",
+          "url": "https://www.frontendinterviewhandbook.com/front-end-system-design",
+          "description": "A framework for answering front-end system design questions.",
+          "type": "article",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "JavaScript Interview Questions",
+          "url": "https://github.com/sudheerj/javascript-interview-questions",
+          "description": "A very long list of questions with answers.",
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2021-10-05",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "System Design Primer",
+          "url": "https://github.com/donnemartin/system-design-primer",
+          "description": "A broad introduction to designing large systems.",
+          "type": "reference",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Pramp",
+          "url": "https://www.pramp.com/",
+          "description": "Practice interviews with other candidates.",
+          "type": "practice",
+          "level": "intermediate",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "Practice projects",
+      "resources": [
+        {
+          "name": "Frontend Mentor",
+          "url": "https://www.frontendmentor.io/",
+          "description": "Build real designs and compare your solution with others.",
+          "chooseWhen": "You want realistic designs to build for practice or a portfolio.",
+          "compareWith": ["devChallenges"],
+          "type": "practice",
+          "level": "all",
+          "price": "freemium",
+          "addedAt": "2021-08-21",
+          "checkedAt": "2026-12-26",
+          "pick": true
+        },
+        {
+          "name": "devChallenges",
+          "url": "https://devchallenges.io/",
+          "description": "Project briefs for building a portfolio.",
+          "type": "practice",
+          "level": "beginner",
+          "price": "freemium",
+          "addedAt": "2021-10-23",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Build Your Own X",
+          "url": "https://github.com/codecrafters-io/build-your-own-x",
+          "description": "Guides for recreating well-known technologies from scratch.",
+          "type": "reference",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "App Ideas",
+          "url": "https://github.com/florinpop17/app-ideas",
+          "description": "Project ideas sorted by difficulty.",
+          "type": "reference",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "100 Days CSS",
+          "url": "https://100dayscss.com/",
+          "description": "One small CSS challenge a day.",
+          "type": "practice",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "iCodeThis",
+          "url": "https://icodethis.com/",
+          "description": "Short interface challenges for daily practice.",
+          "type": "practice",
+          "level": "beginner",
+          "price": "freemium",
+          "addedAt": "2023-07-20",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "CodeCrafters",
+          "url": "https://codecrafters.io/",
+          "description": "Rebuild Git, Redis and other tools with automatic tests.",
+          "type": "practice",
+          "level": "advanced",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Advent of Code",
+          "url": "https://adventofcode.com/",
+          "description": "A yearly December series of programming puzzles.",
+          "type": "practice",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "First Contributions",
+          "url": "https://github.com/firstcontributions/first-contributions",
+          "description": "Walks you through your first open source pull request.",
+          "type": "practice",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "Algorithms",
+      "resources": [
+        {
+          "name": "NeetCode",
+          "url": "https://neetcode.io/",
+          "description": "A focused problem list with video explanations.",
+          "type": "practice",
+          "level": "intermediate",
+          "price": "freemium",
+          "addedAt": "2022-11-05",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "LeetCode",
+          "url": "https://leetcode.com/",
+          "description": "The largest collection of interview-style problems.",
+          "type": "practice",
+          "level": "intermediate",
+          "price": "freemium",
+          "addedAt": "2021-09-12"
+        },
+        {
+          "name": "Exercism",
+          "url": "https://exercism.org/",
+          "description": "Language exercises with optional human mentoring.",
+          "type": "practice",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "JavaScript Algorithms",
+          "url": "https://github.com/trekhleb/javascript-algorithms",
+          "description": "Common algorithms and data structures implemented in JavaScript.",
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2021-10-07",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Codewars",
+          "url": "https://www.codewars.com/",
+          "description": "Small coding challenges with ranked solutions to learn from.",
+          "type": "practice",
+          "level": "all",
+          "price": "freemium",
+          "addedAt": "2021-08-21",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Big-O Cheat Sheet",
+          "url": "https://www.bigocheatsheet.com/",
+          "description": "Time and space complexity of common algorithms on one page.",
+          "type": "reference",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    }
+  ]
+}

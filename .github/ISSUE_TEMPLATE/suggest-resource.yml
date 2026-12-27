@@ -1,0 +1,76 @@
+name: Suggest a resource
+description: Suggest one resource for the collection.
+title: 'Suggestion: '
+body:
+  - type: markdown
+    attributes:
+      value: Suggestions that do not meet the [contribution rules](https://github.com/aycanogut/front-end-resources/blob/main/CONTRIBUTING.md) are closed without discussion.
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      description: The direct link, without tracking or referral parameters.
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Topic
+      options:
+        - Fundamentals
+        - CSS & Styling
+        - Frameworks
+        - Testing
+        - Performance
+        - Security
+        - Accessibility
+        - Tooling
+        - AI
+        - Design
+        - Career
+        - Community
+    validations:
+      required: true
+  - type: textarea
+    id: value
+    attributes:
+      label: What front-end problem does it solve?
+    validations:
+      required: true
+  - type: textarea
+    id: difference
+    attributes:
+      label: How is it different from what is already listed?
+      description: Name the closest listed resource and explain the difference in one sentence.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Who else uses or recommends it?
+      description: Link to independent articles, discussions or projects. Your own posts do not count.
+    validations:
+      required: true
+  - type: dropdown
+    id: relationship
+    attributes:
+      label: What is your relationship to it?
+      options:
+        - None, I only use it
+        - I made it or contribute to it
+        - I work for or am paid by the people who made it
+        - I am submitting this for someone else
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Checks
+      options:
+        - label: It has been public for at least six months.
+          required: true
+        - label: It is not already listed or in the archive.
+          required: true
+        - label: I have used it myself.
+          required: true

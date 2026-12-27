@@ -1,43 +1,36 @@
-# 👋 Introduction
+# Frontend Resources
 
-This project intends to collect all the resources related to web development (mostly front-end) and design in one place.
+A small, reviewed collection of front-end resources, with clear advice on what to use and what to leave behind.
 
-## Website
+**[fe-resources.vercel.app](https://fe-resources.vercel.app)**
 
-This website is built using [Fumadocs](https://fumadocs.vercel.app/), a documentation framework.
+- **Resources:** links grouped into 12 topics. Each one has a description, type, level and price.
+- **Guides:** one recommendation and two alternatives for common technical choices.
+- **Archive:** outdated tools and what replaced them.
 
-### Installation
+## Suggest a resource
 
-```
-$ pnpm i
-```
+Open a [resource suggestion](https://github.com/aycanogut/front-end-resources/issues/new?template=suggest-resource.yml) after reading the [contribution rules](CONTRIBUTING.md). Pull requests that only add a link are closed.
 
-### Local Development
+## Development
 
-```
-$ pnpm start
-```
+You need Node.js 24 and pnpm.
 
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
-
-### Build
-
-```
-$ pnpm build
+```bash
+pnpm install
+pnpm dev
 ```
 
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
+| Command            | What it does                                                      |
+| ------------------ | ----------------------------------------------------------------- |
+| `pnpm validate`    | Checks the content files against the schema and finds duplicates. |
+| `pnpm check-links` | Requests every link. Add `--write` to update `checkedAt` dates.   |
+| `pnpm typecheck`   | Checks types.                                                     |
+| `pnpm format`      | Formats the code.                                                 |
+| `pnpm build`       | Creates a production build.                                       |
 
-## Contributing
-
-If you have any front-end resources that you would like to share, please feel free to open a pull request with your additions. Please make sure to follow the formatting of the existing resources and to add your resource to the appropriate section.
+Content is in `content/`. The site is built with Next.js and Tailwind CSS.
 
 ## License
 
-This repository is licensed under the MIT License. See LICENSE for more information.
-
-## Contributors
-
-<a href="https://github.com/aycanogut/front-end-resources/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=aycanogut/front-end-resources" />
-</a>
+[MIT](LICENSE.md)

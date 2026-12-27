@@ -1,0 +1,17 @@
+name: Report a problem
+description: Report a dead link, an outdated tool, a wrong description or a problem with the site.
+title: 'Problem: '
+body:
+  - type: input
+    id: resource
+    attributes:
+      label: Resource or page
+      description: The name or link of the resource, or the page on the site.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+    validations:
+      required: true

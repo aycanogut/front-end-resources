@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Create React App",
+    "reason": "The React team deprecated it for new apps in February 2025.",
+    "source": "https://react.dev/blog/2025/02/14/sunsetting-create-react-app",
+    "replacement": "Vite"
+  },
+  {
+    "name": "Remix v2",
+    "reason": "Its framework features moved into React Router v7. The Remix name now belongs to a separate project.",
+    "source": "https://reactrouter.com/upgrading/remix",
+    "replacement": "React Router"
+  },
+  {
+    "name": "Recoil",
+    "reason": "Meta archived the repository in January 2025. Jotai uses a similar atomic model.",
+    "source": "https://github.com/facebookexperimental/Recoil",
+    "replacement": "Jotai"
+  },
+  {
+    "name": "React Hot Loader",
+    "reason": "Its own README asks you to remove it where Fast Refresh is supported. Vite and Next.js support it by default.",
+    "source": "https://github.com/gaearon/react-hot-loader",
+    "replacement": "Vite"
+  },
+  {
+    "name": "Stitches",
+    "reason": "The maintainers announced in June 2023 that it is no longer actively maintained.",
+    "source": "https://github.com/stitchesjs/stitches",
+    "replacement": "Panda CSS"
+  },
+  {
+    "name": "Node Sass",
+    "reason": "The package is deprecated on npm in favor of Dart Sass.",
+    "source": "https://www.npmjs.com/package/node-sass",
+    "replacement": "Sass"
+  },
+  {
+    "name": "TSLint",
+    "reason": "It is deprecated and archived. ESLint supports TypeScript through typescript-eslint.",
+    "source": "https://github.com/palantir/tslint",
+    "replacement": "ESLint"
+  },
+  {
+    "name": "Moment.js",
+    "reason": "The maintainers describe it as a legacy project in maintenance mode. Native Intl covers most formatting.",
+    "source": "https://momentjs.com/docs/#/-project-status/",
+    "replacement": "Intl on MDN"
+  },
+  {
+    "name": "Enzyme",
+    "reason": "The project never published an official adapter for React 17 or later.",
+    "source": "https://github.com/enzymejs/enzyme",
+    "replacement": "Testing Library"
+  }
+]
