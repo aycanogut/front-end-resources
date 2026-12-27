@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Contribution rules
+    url: https://github.com/aycanogut/front-end-resources/blob/main/CONTRIBUTING.md
+    about: Read what gets accepted before you suggest a resource.

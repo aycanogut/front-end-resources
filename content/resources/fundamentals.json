@@ -1,0 +1,647 @@
+{
+  "title": "Fundamentals",
+  "description": "HTML, JavaScript, TypeScript and how the web works.",
+  "groups": [
+    {
+      "title": "Start here",
+      "resources": [
+        {
+          "name": "MDN Web Docs",
+          "url": "https://developer.mozilla.org/en-US/",
+          "description": "The reference for HTML, CSS, JavaScript and web APIs. Check here before any other source.",
+          "chooseWhen": "You need to know exactly how a feature behaves or which browsers support it.",
+          "compareWith": ["DevDocs"],
+          "type": "docs",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2022-09-20",
+          "checkedAt": "2026-12-26",
+          "pick": true
+        },
+        {
+          "name": "MDN Learn Web Development",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+          "description": "A structured path from first HTML page to working with frameworks, written by the MDN team.",
+          "chooseWhen": "You start from zero and want a structured path from an open source team.",
+          "compareWith": ["The Odin Project", "freeCodeCamp"],
+          "type": "course",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "The Odin Project",
+          "url": "https://www.theodinproject.com/",
+          "description": "A full open source curriculum built around projects rather than video lessons.",
+          "chooseWhen": "You want to build projects on your own computer from the start.",
+          "compareWith": ["freeCodeCamp", "Full Stack Open"],
+          "type": "course",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2021-08-21",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "freeCodeCamp",
+          "url": "https://www.freecodecamp.org/",
+          "description": "Interactive lessons and projects you complete in the browser, from basic HTML to full-stack.",
+          "chooseWhen": "You want short exercises in the browser with no setup.",
+          "compareWith": ["The Odin Project", "MDN Learn Web Development"],
+          "type": "course",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2021-08-21",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Web Dev for Beginners",
+          "url": "https://github.com/microsoft/Web-Dev-For-Beginners",
+          "description": "Microsoft's lesson plan with quizzes and small projects, useful for self-study or teaching.",
+          "type": "course",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2021-10-05",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "DevDocs",
+          "url": "https://devdocs.io/",
+          "description": "Many API docs in one searchable interface that also works offline.",
+          "chooseWhen": "You search several docs often, or need them offline.",
+          "compareWith": ["MDN Web Docs"],
+          "type": "reference",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2021-08-19",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "web.dev Courses",
+          "url": "https://web.dev/learn",
+          "description": "Free courses on HTML, CSS, forms, images, testing and more in one place.",
+          "type": "course",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Full Stack Open",
+          "url": "https://fullstackopen.com/en/",
+          "description": "The University of Helsinki's course on React, Node.js, testing and TypeScript.",
+          "chooseWhen": "You can already program and want modern React and Node.js.",
+          "compareWith": ["The Odin Project"],
+          "type": "course",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "CS50x",
+          "url": "https://cs50.harvard.edu/x/",
+          "description": "Harvard's introduction to computer science, for a base that outlasts any framework.",
+          "chooseWhen": "You want computer science basics, not only web development.",
+          "compareWith": ["The Missing Semester"],
+          "type": "course",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "The Missing Semester",
+          "url": "https://missing.csail.mit.edu/",
+          "description": "MIT lessons on the shell, editors, Git and debugging that most courses skip.",
+          "chooseWhen": "You can code but feel slow in the shell, editor or Git.",
+          "compareWith": ["CS50x"],
+          "type": "course",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "HTML",
+      "resources": [
+        {
+          "name": "HTML for People",
+          "url": "https://htmlforpeople.com/",
+          "description": "A friendly web book that takes complete beginners to a published site using only HTML.",
+          "chooseWhen": "You have never written a web page before.",
+          "compareWith": ["Learn HTML"],
+          "type": "book",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2024-10-17",
+          "checkedAt": "2026-12-26",
+          "pick": true
+        },
+        {
+          "name": "Learn HTML",
+          "url": "https://web.dev/learn/html",
+          "description": "Covers semantics, forms and metadata with more depth than most introductions.",
+          "chooseWhen": "You know some HTML and want to fill the gaps.",
+          "compareWith": ["HTML for People"],
+          "type": "course",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Learn Forms",
+          "url": "https://web.dev/learn/forms",
+          "description": "Everything about building forms that are usable, accessible and autofill-friendly.",
+          "type": "course",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "HTML Best Practices",
+          "url": "https://github.com/hail2u/html-best-practices",
+          "description": "Side-by-side good and bad markup examples for code reviews.",
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2021-12-16",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "W3C Markup Validator",
+          "url": "https://validator.w3.org/",
+          "description": "Finds invalid markup in a URL, a file or pasted HTML.",
+          "type": "tool",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2021-08-20"
+        },
+        {
+          "name": "Building an Adaptive Favicon",
+          "url": "https://web.dev/articles/building/an-adaptive-favicon",
+          "description": "Shows how to make one SVG favicon respond to light and dark mode.",
+          "type": "article",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "HTML Elements Reference",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements",
+          "description": "Every element with its purpose, attributes and accessibility notes.",
+          "type": "reference",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "HTMHell",
+          "url": "https://www.htmhell.dev/",
+          "description": "Real examples of bad markup, with explanations and better versions.",
+          "type": "article",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "A Blog Post With Every HTML Element",
+          "url": "https://www.patrickweaver.net/blog/a-blog-post-with-every-html-element/",
+          "description": "Shows each element in context, so the unusual ones are easier to remember.",
+          "type": "article",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2023-08-15",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "JavaScript",
+      "resources": [
+        {
+          "name": "The Modern JavaScript Tutorial",
+          "url": "https://javascript.info/",
+          "description": "A complete walk through the language and the browser, with exercises after each chapter.",
+          "chooseWhen": "You are learning JavaScript and want one source from start to finish.",
+          "compareWith": ["Eloquent JavaScript", "You Don't Know JS Yet"],
+          "type": "course",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2021-09-16",
+          "checkedAt": "2026-12-26",
+          "pick": true
+        },
+        {
+          "name": "Eloquent JavaScript",
+          "url": "https://eloquentjavascript.net/",
+          "description": "A classic book that teaches programming and JavaScript together, readable online.",
+          "chooseWhen": "You prefer a book with exercises and like to think about programming.",
+          "compareWith": ["The Modern JavaScript Tutorial", "You Don't Know JS Yet"],
+          "type": "book",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2021-08-19",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "You Don't Know JS Yet",
+          "url": "https://github.com/getify/You-Dont-Know-JS",
+          "description": "Explains scope, closures, types and other mechanics that most tutorials skip.",
+          "chooseWhen": "You use JavaScript daily and want to know how it really works.",
+          "compareWith": ["Eloquent JavaScript", "The Modern JavaScript Tutorial"],
+          "type": "book",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2021-08-19",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "JavaScript30",
+          "url": "https://javascript30.com/",
+          "description": "Thirty small projects in thirty days with no frameworks or libraries.",
+          "chooseWhen": "You know the basics and want small projects without a framework.",
+          "compareWith": ["The Modern JavaScript Tutorial"],
+          "type": "course",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2021-10-06",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "JavaScript Questions",
+          "url": "https://github.com/lydiahallie/javascript-questions",
+          "description": "Multiple choice questions with explanations that expose gaps in language knowledge.",
+          "type": "practice",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Clean Code JavaScript",
+          "url": "https://github.com/ryanmcdermott/clean-code-javascript",
+          "description": "Clean Code principles translated into JavaScript examples.",
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2021-10-07",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Statements vs. Expressions",
+          "url": "https://www.joshwcomeau.com/javascript/statements-vs-expressions/",
+          "description": "Clears up a distinction that makes JSX and arrow functions much easier to understand.",
+          "type": "article",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2022-07-19",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Functional-Light JavaScript",
+          "url": "https://github.com/getify/Functional-Light-JS",
+          "description": "Functional programming ideas you can use without the academic vocabulary.",
+          "chooseWhen": "You want practical functional ideas without heavy theory.",
+          "compareWith": ["Mostly Adequate Guide to Functional Programming"],
+          "type": "book",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2022-04-18",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Mostly Adequate Guide to Functional Programming",
+          "url": "https://mostly-adequate.gitbook.io/mostly-adequate-guide",
+          "description": "A deeper and often funny introduction to functional programming in JavaScript.",
+          "chooseWhen": "You want to go deep into functional programming, with humor.",
+          "compareWith": ["Functional-Light JavaScript"],
+          "type": "book",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "JavaScript Visualizer 9000",
+          "url": "https://www.jsv9000.app/",
+          "description": "Animates the call stack, event loop and task queues for your own code.",
+          "type": "tool",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Tasks, Microtasks, Queues and Schedules",
+          "url": "https://jakearchibald.com/2015/tasks-microtasks-queues-and-schedules/",
+          "description": "Steps through the event loop until promise and timeout order makes sense.",
+          "type": "article",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Just JavaScript",
+          "url": "https://justjavascript.com/",
+          "description": "Dan Abramov and Maggie Appleton rebuild your mental model of values and variables.",
+          "chooseWhen": "Values, references and mutation still confuse you.",
+          "compareWith": ["You Don't Know JS Yet"],
+          "type": "course",
+          "level": "intermediate",
+          "price": "paid",
+          "addedAt": "2021-09-17",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "TC39 Proposals",
+          "url": "https://github.com/tc39/proposals",
+          "description": "Shows which JavaScript features are coming and how far along they are.",
+          "type": "reference",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "node.green",
+          "url": "https://node.green/",
+          "description": "Lists which ECMAScript features each Node.js version supports.",
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Operator Lookup",
+          "url": "https://www.joshwcomeau.com/operator-lookup/",
+          "description": "Explains any JavaScript operator, from the common to the obscure.",
+          "type": "tool",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Does It Mutate?",
+          "url": "https://doesitmutate.xyz/",
+          "description": "Tells you which array methods change the original array.",
+          "type": "reference",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Promises From the Ground Up",
+          "url": "https://www.joshwcomeau.com/javascript/promises/",
+          "description": "Builds up to promises from the single-threaded basics.",
+          "type": "article",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "TypeScript",
+      "resources": [
+        {
+          "name": "TypeScript Handbook",
+          "url": "https://www.typescriptlang.org/docs/",
+          "description": "The official guide, and the best place to start for the type system.",
+          "chooseWhen": "You know JavaScript and are starting with types.",
+          "compareWith": ["Total TypeScript", "The Concise TypeScript Book"],
+          "type": "docs",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2022-09-20",
+          "checkedAt": "2026-12-26",
+          "pick": true
+        },
+        {
+          "name": "Total TypeScript",
+          "url": "https://www.totaltypescript.com/",
+          "description": "Matt Pocock's workshops and free tutorials for moving past the basics.",
+          "chooseWhen": "You want to learn advanced TypeScript through exercises.",
+          "compareWith": ["Type Challenges", "Effective TypeScript"],
+          "type": "course",
+          "level": "intermediate",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "The Concise TypeScript Book",
+          "url": "https://github.com/gibbok/typescript-book",
+          "description": "An open source book that covers the language quickly without filler.",
+          "chooseWhen": "You want a free, short book that covers most of the language.",
+          "compareWith": ["TypeScript Handbook", "Effective TypeScript"],
+          "type": "book",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-09-09",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "React TypeScript Cheatsheets",
+          "url": "https://github.com/typescript-cheatsheets/react",
+          "description": "Answers the typing questions that come up when using TypeScript with React.",
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2022-01-30",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Type Challenges",
+          "url": "https://github.com/type-challenges/type-challenges",
+          "description": "Type-level puzzles, from warm-ups to extreme.",
+          "chooseWhen": "You enjoy puzzles and want to master the type system.",
+          "compareWith": ["TypeScript Exercises", "Type-Level TypeScript"],
+          "type": "practice",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2022-01-30",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "TypeScript Error Translator",
+          "url": "https://ts-error-translator.vercel.app/",
+          "description": "Turns cryptic compiler errors into plain English.",
+          "chooseWhen": "A TypeScript error is long and you cannot see the real problem.",
+          "type": "tool",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2022-05-23",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "TypeScript Playground",
+          "url": "https://www.typescriptlang.org/play/",
+          "description": "Try types, inspect the output and share a reproduction.",
+          "type": "tool",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Effective TypeScript",
+          "url": "https://effectivetypescript.com/",
+          "description": "Dan Vanderkam's articles alongside the book of the same name.",
+          "chooseWhen": "You use TypeScript at work and want better habits.",
+          "compareWith": ["Total TypeScript", "The Concise TypeScript Book"],
+          "type": "blog",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "TypeScript Exercises",
+          "url": "https://typescript-exercises.github.io/",
+          "description": "Fix typed code in the browser, with difficulty that rises gradually.",
+          "chooseWhen": "You know the basics and want realistic practice.",
+          "compareWith": ["Type Challenges"],
+          "type": "practice",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2021-09-09",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "ts-reset",
+          "url": "https://github.com/mattpocock/ts-reset",
+          "description": "Improves the built-in types for JSON.parse, fetch and array filtering.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "TSConfig Reference",
+          "url": "https://www.typescriptlang.org/tsconfig/",
+          "description": "Explains every compiler option with examples.",
+          "type": "docs",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Type-Level TypeScript",
+          "url": "https://type-level-typescript.com/",
+          "description": "Treats the type system as a language of its own, with interactive challenges.",
+          "chooseWhen": "You want a course that explains advanced types step by step.",
+          "compareWith": ["Type Challenges"],
+          "type": "course",
+          "level": "advanced",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "How the web works",
+      "resources": [
+        {
+          "name": "How Web Works",
+          "url": "https://github.com/vasanthk/how-web-works",
+          "description": "What happens between typing a URL and seeing the page, step by step.",
+          "type": "article",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2021-08-19",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "How DNS Works",
+          "url": "https://dnsimple.com/comics/how-dns-works",
+          "description": "A comic that explains domain name resolution.",
+          "type": "article",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "How HTTPS Works",
+          "url": "https://dnsimple.com/comics/how-https-works",
+          "description": "A comic that explains certificates, encryption and handshakes.",
+          "type": "article",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "The Twelve-Factor App",
+          "url": "https://12factor.net/",
+          "description": "Principles for deployable web apps that explain why config and builds work as they do.",
+          "type": "article",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2023-05-19",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "High Performance Browser Networking",
+          "url": "https://hpbn.co/",
+          "description": "Ilya Grigorik's book on TCP, TLS, HTTP and WebRTC for browser developers.",
+          "type": "book",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "HTTP Cats",
+          "url": "https://http.cat/",
+          "description": "HTTP status codes you will actually remember.",
+          "type": "reference",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "How Browsers Work",
+          "url": "https://web.dev/articles/howbrowserswork",
+          "description": "A long, classic look at parsing, layout and painting inside the browser.",
+          "chooseWhen": "You want the classic, detailed explanation of rendering.",
+          "compareWith": ["Inside Look at Modern Web Browser"],
+          "type": "article",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Inside Look at Modern Web Browser",
+          "url": "https://developer.chrome.com/blog/inside-browser-part1",
+          "description": "Mariko Kosaka's illustrated tour of browser processes and rendering.",
+          "chooseWhen": "You want an illustrated tour of how Chrome loads and draws a page.",
+          "compareWith": ["How Browsers Work"],
+          "type": "article",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    }
+  ]
+}

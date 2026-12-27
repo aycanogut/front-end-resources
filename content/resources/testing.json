@@ -1,0 +1,277 @@
+{
+  "title": "Testing",
+  "description": "Unit, component and end-to-end tests.",
+  "groups": [
+    {
+      "title": "Learn",
+      "resources": [
+        {
+          "name": "Learn Testing",
+          "url": "https://web.dev/learn/testing",
+          "description": "Explains what to test, where and why before getting into tools.",
+          "chooseWhen": "You are unsure what to test, or where to begin.",
+          "compareWith": ["The Testing Trophy"],
+          "type": "course",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26",
+          "pick": true
+        },
+        {
+          "name": "The Testing Trophy",
+          "url": "https://kentcdodds.com/blog/the-testing-trophy-and-testing-classifications",
+          "description": "A useful way to decide how much unit, integration and end-to-end testing you need.",
+          "chooseWhen": "You test front-end apps and want to know why integration tests matter most.",
+          "compareWith": ["The Practical Test Pyramid"],
+          "type": "article",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Common Mistakes with React Testing Library",
+          "url": "https://kentcdodds.com/blog/common-mistakes-with-react-testing-library",
+          "description": "Fixes the habits that make component tests brittle.",
+          "type": "article",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "JavaScript Testing Best Practices",
+          "url": "https://github.com/goldbergyoni/javascript-testing-best-practices",
+          "description": "A long, example-driven list of testing guidelines.",
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "The Practical Test Pyramid",
+          "url": "https://martinfowler.com/articles/practical-test-pyramid.html",
+          "description": "Explains each test level and what it should cover.",
+          "chooseWhen": "You want a classic view with many fast tests at the bottom.",
+          "compareWith": ["The Testing Trophy"],
+          "type": "article",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Write Tests. Not Too Many. Mostly Integration.",
+          "url": "https://kentcdodds.com/blog/write-tests",
+          "description": "The short argument for tests that give confidence, not coverage numbers.",
+          "type": "article",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Testing JavaScript",
+          "url": "https://www.testingjavascript.com/",
+          "description": "Kent C. Dodds on the full range of JavaScript testing.",
+          "type": "course",
+          "level": "intermediate",
+          "price": "paid",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Playwright Best Practices",
+          "url": "https://playwright.dev/docs/best-practices",
+          "description": "Official advice for tests that stay stable as the app changes.",
+          "type": "docs",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "Unit and component",
+      "resources": [
+        {
+          "name": "Vitest",
+          "url": "https://vitest.dev/",
+          "description": "A fast test runner that shares your Vite config and has a Jest-compatible API.",
+          "chooseWhen": "You start a new project or already use Vite.",
+          "compareWith": ["Jest", "Storybook"],
+          "type": "tool",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26",
+          "pick": true
+        },
+        {
+          "name": "Jest",
+          "url": "https://jestjs.io/",
+          "description": "The established test runner, common in existing projects.",
+          "chooseWhen": "The project already has a working Jest setup, or you test React Native.",
+          "compareWith": ["Vitest"],
+          "type": "tool",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Testing Library",
+          "url": "https://testing-library.com/",
+          "description": "Tests components the way users find and use them.",
+          "chooseWhen": "You want tests that survive refactoring because they check what people see.",
+          "compareWith": ["Storybook"],
+          "type": "library",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Storybook",
+          "url": "https://storybook.js.org/",
+          "description": "Develop, document and test components in isolation.",
+          "chooseWhen": "You build components in isolation and want to test them in a real browser.",
+          "compareWith": ["Vitest", "Chromatic"],
+          "type": "tool",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2021-10-07",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Mock Service Worker",
+          "url": "https://mswjs.io/",
+          "description": "Intercepts requests at the network level so mocks work in tests and in the browser.",
+          "chooseWhen": "Tests, stories and local development should share the same mocked API.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Testing Playground",
+          "url": "https://testing-playground.com/",
+          "description": "Suggests the best Testing Library query for an element.",
+          "chooseWhen": "You are unsure which Testing Library query to use.",
+          "compareWith": ["Testing Library"],
+          "type": "tool",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "fast-check",
+          "url": "https://fast-check.dev/",
+          "description": "Property-based tests that find the inputs you did not think of.",
+          "chooseWhen": "A function has many edge cases that examples would miss.",
+          "compareWith": ["Vitest"],
+          "type": "library",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Happy DOM",
+          "url": "https://github.com/capricorn86/happy-dom",
+          "description": "A fast browser environment for tests that do not need a real browser.",
+          "chooseWhen": "You want a lightweight DOM for unit tests and do not need full browser behavior.",
+          "compareWith": ["Vitest"],
+          "type": "library",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "End to end",
+      "resources": [
+        {
+          "name": "Playwright",
+          "url": "https://playwright.dev/",
+          "description": "Cross-browser testing with auto-waiting, traces and parallel runs.",
+          "chooseWhen": "You need coverage in Chromium, Firefox and WebKit.",
+          "compareWith": ["Cypress"],
+          "type": "tool",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26",
+          "pick": true
+        },
+        {
+          "name": "Cypress",
+          "url": "https://www.cypress.io/",
+          "description": "End-to-end and component tests with an interactive runner.",
+          "chooseWhen": "Your team values its interactive runner or already has a Cypress suite.",
+          "compareWith": ["Playwright"],
+          "type": "tool",
+          "level": "intermediate",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Chromatic",
+          "url": "https://www.chromatic.com/",
+          "description": "Visual regression tests for Storybook, from the Storybook maintainers.",
+          "chooseWhen": "You mainly want to catch visual changes in components.",
+          "compareWith": ["Playwright", "Storybook"],
+          "type": "tool",
+          "level": "intermediate",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "WebdriverIO",
+          "url": "https://webdriver.io/",
+          "description": "Browser and mobile automation based on open standards.",
+          "chooseWhen": "You need browser and native mobile tests in one framework.",
+          "compareWith": ["Playwright"],
+          "type": "tool",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Argos",
+          "url": "https://argos-ci.com/",
+          "description": "Visual regression testing that fits Playwright, Cypress and Storybook.",
+          "chooseWhen": "You want visual checks on top of Playwright or Cypress tests.",
+          "compareWith": ["Chromatic"],
+          "type": "tool",
+          "level": "intermediate",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Puppeteer",
+          "url": "https://pptr.dev/",
+          "description": "Automates Chrome and Firefox, useful for scripts as well as tests.",
+          "chooseWhen": "You automate a browser for screenshots, PDFs or scripts, not for a test suite.",
+          "compareWith": ["Playwright"],
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    }
+  ]
+}

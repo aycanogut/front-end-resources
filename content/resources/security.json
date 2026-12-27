@@ -1,0 +1,232 @@
+{
+  "title": "Security",
+  "description": "Protect your users, your app and your dependencies.",
+  "groups": [
+    {
+      "title": "Learn",
+      "resources": [
+        {
+          "name": "Learn Privacy",
+          "url": "https://web.dev/learn/privacy",
+          "description": "How to collect less data and handle third parties responsibly.",
+          "chooseWhen": "You add analytics, embeds or any form that collects personal data.",
+          "compareWith": ["Web Security on MDN"],
+          "type": "course",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26",
+          "pick": true
+        },
+        {
+          "name": "Web Security on MDN",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/Security",
+          "description": "A clear overview of browser security features and common attacks.",
+          "chooseWhen": "You want the basics of browser security in one place.",
+          "compareWith": ["OWASP Top Ten"],
+          "type": "docs",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "OWASP Cheat Sheet Series",
+          "url": "https://cheatsheetseries.owasp.org/",
+          "description": "Short, practical guidance on XSS, CSRF, authentication and more.",
+          "chooseWhen": "You are about to build a feature and need concrete rules.",
+          "compareWith": ["OWASP Top Ten"],
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Web Security Academy",
+          "url": "https://portswigger.net/web-security",
+          "description": "Labs where you exploit vulnerabilities to understand how to prevent them.",
+          "chooseWhen": "You learn best by attacking real examples in labs.",
+          "compareWith": ["XSS Game"],
+          "type": "course",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "OWASP Top Ten",
+          "url": "https://owasp.org/projects/top-ten",
+          "description": "The most critical web application risks, and a shared vocabulary for reviews.",
+          "chooseWhen": "You need a shared starting point for a security review.",
+          "compareWith": ["OWASP Cheat Sheet Series"],
+          "type": "reference",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Content Security Policy",
+          "url": "https://web.dev/articles/csp",
+          "description": "Explains how a policy limits the damage of cross-site scripting.",
+          "type": "article",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Fearless CORS",
+          "url": "https://jub0bs.com/posts/2023-02-08-fearless-cors/",
+          "description": "A design-level look at doing CORS correctly.",
+          "type": "article",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Lucia",
+          "url": "https://lucia-auth.com/",
+          "description": "Teaches how to build session authentication yourself.",
+          "chooseWhen": "You want to write session handling yourself and understand each step.",
+          "compareWith": ["The Copenhagen Book", "Better Auth"],
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "The Copenhagen Book",
+          "url": "https://copenhagen.pilcrowonpaper.com/",
+          "description": "Clear guidelines for implementing authentication in web apps.",
+          "chooseWhen": "You review or design authentication and need clear guidelines.",
+          "compareWith": ["Lucia"],
+          "type": "book",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "XS-Leaks Wiki",
+          "url": "https://xsleaks.dev/",
+          "description": "Documents cross-site leaks and the defenses against them.",
+          "type": "reference",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "passkeys.dev",
+          "url": "https://passkeys.dev/",
+          "description": "Practical guidance for adding passkey sign-in.",
+          "type": "docs",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "Tools",
+      "resources": [
+        {
+          "name": "HTTP Observatory",
+          "url": "https://developer.mozilla.org/en-US/observatory",
+          "description": "Scans a site's security headers and explains what to fix.",
+          "chooseWhen": "You want to scan a live site and learn what to fix.",
+          "compareWith": ["Security Headers", "CSP Evaluator"],
+          "type": "tool",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "CSP Evaluator",
+          "url": "https://csp-evaluator.withgoogle.com/",
+          "description": "Finds weak spots in a Content Security Policy.",
+          "chooseWhen": "You wrote a Content Security Policy and want to find weak spots.",
+          "compareWith": ["HTTP Observatory"],
+          "type": "tool",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "DOMPurify",
+          "url": "https://github.com/cure53/DOMPurify",
+          "description": "Sanitizes untrusted HTML before it reaches the DOM.",
+          "chooseWhen": "You must render HTML that comes from users or a CMS.",
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Socket",
+          "url": "https://socket.dev/",
+          "description": "Flags suspicious behavior in npm dependencies.",
+          "chooseWhen": "You want to spot risky behavior in dependencies before you add them.",
+          "type": "tool",
+          "level": "intermediate",
+          "price": "freemium",
+          "addedAt": "2026-12-26"
+        },
+        {
+          "name": "Security Headers",
+          "url": "https://securityheaders.com/",
+          "description": "Grades the security headers of any URL.",
+          "chooseWhen": "You want a quick grade for response headers.",
+          "compareWith": ["HTTP Observatory"],
+          "type": "tool",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26"
+        },
+        {
+          "name": "XSS Game",
+          "url": "https://xss-game.appspot.com/",
+          "description": "Google's short game about finding cross-site scripting bugs.",
+          "chooseWhen": "You want a short, playful introduction to cross-site scripting.",
+          "compareWith": ["Web Security Academy"],
+          "type": "practice",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Better Auth",
+          "url": "https://better-auth.com/",
+          "description": "A TypeScript authentication library that works with many frameworks.",
+          "chooseWhen": "You want a TypeScript library for authentication in your own app.",
+          "compareWith": ["Lucia"],
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "JWT.io",
+          "url": "https://www.jwt.io/",
+          "description": "Decodes tokens and explains their structure.",
+          "chooseWhen": "You need to read what is inside a token while debugging.",
+          "type": "tool",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    }
+  ]
+}

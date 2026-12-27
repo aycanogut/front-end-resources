@@ -1,0 +1,996 @@
+{
+  "title": "Design",
+  "description": "Color, type, icons and design systems for developers.",
+  "groups": [
+    {
+      "title": "Learn",
+      "resources": [
+        {
+          "name": "Refactoring UI",
+          "url": "https://refactoringui.com/",
+          "description": "Practical design advice from the Tailwind CSS creators, written for developers.",
+          "chooseWhen": "You can build interfaces but they never look quite right.",
+          "compareWith": ["Laws of UX"],
+          "type": "book",
+          "level": "intermediate",
+          "price": "paid",
+          "addedAt": "2022-12-30",
+          "checkedAt": "2026-12-26",
+          "pick": true
+        },
+        {
+          "name": "Laws of UX",
+          "url": "https://lawsofux.com/",
+          "description": "Psychology principles behind good interfaces, one page each.",
+          "chooseWhen": "You want short principles to explain a design decision.",
+          "compareWith": ["Nielsen Norman Group Articles"],
+          "type": "reference",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2021-08-19",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Web Interface Guidelines",
+          "url": "https://interfaces.rauno.me/",
+          "description": "A concise list of details that make web interfaces feel right.",
+          "chooseWhen": "You build interfaces and want a checklist of details.",
+          "compareWith": ["Checklist Design"],
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2023-07-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Learn Responsive Design",
+          "url": "https://web.dev/learn/design",
+          "description": "Modern responsive design, from media queries to user preferences.",
+          "type": "course",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2021-12-13",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Atomic Design",
+          "url": "https://atomicdesign.bradfrost.com/",
+          "description": "Brad Frost's book on building design systems, readable online.",
+          "type": "book",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Crafting the Next.js Website",
+          "url": "https://rauno.me/craft/nextjs",
+          "description": "A look at the interaction details behind a polished product page.",
+          "type": "article",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2023-08-07",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Nielsen Norman Group Articles",
+          "url": "https://www.nngroup.com/articles/",
+          "description": "Research-based articles on usability.",
+          "chooseWhen": "You want research behind a usability question.",
+          "compareWith": ["Laws of UX"],
+          "type": "article",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Growth.Design Case Studies",
+          "url": "https://growth.design/case-studies",
+          "description": "Product psychology explained in comic form.",
+          "chooseWhen": "You like learning UX from real product examples.",
+          "compareWith": ["Laws of UX"],
+          "type": "article",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Emil Kowalski",
+          "url": "https://emilkowal.ski/",
+          "description": "Short essays on animation and the details of interface polish.",
+          "type": "blog",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Design System Checklist",
+          "url": "https://www.designsystemchecklist.com/",
+          "description": "Helps you plan or review a design system.",
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Hack Design",
+          "url": "https://hackdesign.org/",
+          "description": "Design lessons for people who build software.",
+          "type": "course",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Checklist Design",
+          "url": "https://www.checklist.design/",
+          "description": "Checklists for common screens, components and flows.",
+          "chooseWhen": "You design a common page or component and want to miss nothing.",
+          "compareWith": ["Web Interface Guidelines"],
+          "type": "reference",
+          "level": "beginner",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "Color",
+      "resources": [
+        {
+          "name": "OKLCH Color Picker",
+          "url": "https://oklch.com/",
+          "description": "Picks and converts colors in OKLCH, the space modern CSS palettes use.",
+          "chooseWhen": "You define a palette with even lightness steps in modern CSS.",
+          "compareWith": ["UI Colors"],
+          "type": "tool",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26",
+          "pick": true
+        },
+        {
+          "name": "Coolors",
+          "url": "https://coolors.co/",
+          "description": "Generates and adjusts palettes quickly.",
+          "chooseWhen": "You want to generate a palette quickly.",
+          "compareWith": ["Realtime Colors", "Color Hunt"],
+          "type": "tool",
+          "level": "beginner",
+          "price": "freemium",
+          "addedAt": "2021-09-18",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Adobe Color",
+          "url": "https://color.adobe.com/create/color-wheel",
+          "description": "A color wheel with harmony rules and contrast tools.",
+          "type": "tool",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2021-08-20",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "UI Colors",
+          "url": "https://uicolors.app/",
+          "description": "Creates a full Tailwind color scale from one color.",
+          "chooseWhen": "You have one brand color and need a full Tailwind CSS scale.",
+          "compareWith": ["Radix Colors", "Leonardo"],
+          "type": "tool",
+          "level": "all",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Realtime Colors",
+          "url": "https://www.realtimecolors.com/",
+          "description": "Previews palettes and fonts on a real page layout.",
+          "chooseWhen": "You want to see a palette on a real page before you choose it.",
+          "compareWith": ["Coolors"],
+          "type": "tool",
+          "level": "beginner",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Radix Colors",
+          "url": "https://www.radix-ui.com/colors",
+          "description": "Accessible color scales with a clear purpose for each step.",
+          "chooseWhen": "You want ready scales with a clear purpose for each step and dark mode.",
+          "compareWith": ["UI Colors", "Leonardo"],
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Leonardo",
+          "url": "https://leonardocolor.io/",
+          "description": "Adobe's tool for building palettes from contrast ratios.",
+          "chooseWhen": "You create a color system from target contrast ratios.",
+          "compareWith": ["Radix Colors", "UI Colors"],
+          "type": "tool",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Color Hunt",
+          "url": "https://colorhunt.co/",
+          "description": "A simple, curated stream of color palettes.",
+          "chooseWhen": "You want to browse palettes that people already made.",
+          "compareWith": ["Coolors", "Happy Hues"],
+          "type": "tool",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Happy Hues",
+          "url": "https://www.happyhues.co/",
+          "description": "Shows palettes applied to a real page, with the role of each color.",
+          "chooseWhen": "You are unsure where each palette color should go on a page.",
+          "compareWith": ["Realtime Colors", "Color Hunt"],
+          "type": "reference",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Atmos",
+          "url": "https://atmos.style/",
+          "description": "Builds perceptually even palettes for interfaces.",
+          "type": "tool",
+          "level": "intermediate",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "APCA Contrast Calculator",
+          "url": "https://apcacontrast.com/",
+          "description": "Tests text with a newer perceptual contrast method.",
+          "chooseWhen": "You want to test text contrast with a newer model than WCAG 2.",
+          "compareWith": ["Color and Contrast"],
+          "type": "tool",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Color and Contrast",
+          "url": "https://colorandcontrast.com/",
+          "description": "An interactive guide to color theory for interface work.",
+          "type": "article",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "Typography",
+      "resources": [
+        {
+          "name": "Google Fonts",
+          "url": "https://fonts.google.com/",
+          "description": "A large library of open source fonts with web delivery.",
+          "chooseWhen": "You need a free font and want to compare many quickly.",
+          "compareWith": ["Fontsource"],
+          "type": "tool",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2021-08-20",
+          "checkedAt": "2026-12-26",
+          "pick": true
+        },
+        {
+          "name": "Fontsource",
+          "url": "https://fontsource.org/",
+          "description": "Open source fonts as npm packages for self-hosting.",
+          "chooseWhen": "You want to self-host fonts and manage them through npm.",
+          "compareWith": ["Google Fonts"],
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Geist",
+          "url": "https://vercel.com/font",
+          "description": "An open source typeface for interfaces and code.",
+          "type": "tool",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2024-11-20",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Font Squirrel Webfont Generator",
+          "url": "https://www.fontsquirrel.com/tools/webfont-generator",
+          "description": "Converts and subsets fonts for the web.",
+          "chooseWhen": "You have a licensed font file and need web formats.",
+          "compareWith": ["Fontsource"],
+          "type": "tool",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2021-08-20"
+        },
+        {
+          "name": "Utopia",
+          "url": "https://utopia.fyi/",
+          "description": "Generates fluid type and space scales that need no breakpoints.",
+          "chooseWhen": "Type and spacing should scale smoothly between screen sizes.",
+          "compareWith": ["Typescale"],
+          "type": "tool",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Practical Typography",
+          "url": "https://practicaltypography.com/",
+          "description": "Matthew Butterick's rules for text that looks professional.",
+          "chooseWhen": "You want to learn why text looks good, not only which font to use.",
+          "compareWith": ["Better Web Type"],
+          "type": "book",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Fontshare",
+          "url": "https://www.fontshare.com/",
+          "description": "Quality free fonts from the Indian Type Foundry.",
+          "chooseWhen": "You want free fonts beyond the most common choices.",
+          "compareWith": ["Google Fonts"],
+          "type": "tool",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Typescale",
+          "url": "https://typescale.com/",
+          "description": "Previews type scales and exports the CSS.",
+          "chooseWhen": "You need a simple set of font sizes from one ratio.",
+          "compareWith": ["Utopia"],
+          "type": "tool",
+          "level": "beginner",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Wakamai Fondue",
+          "url": "https://wakamaifondue.com/",
+          "description": "Shows everything a font file can do, with the CSS to use it.",
+          "chooseWhen": "You want to know which features a font file supports.",
+          "compareWith": ["Variable Fonts"],
+          "type": "tool",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Variable Fonts",
+          "url": "https://v-fonts.com/",
+          "description": "A place to find and test variable fonts.",
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Fonts In Use",
+          "url": "https://fontsinuse.com/",
+          "description": "An archive of typography in real projects.",
+          "type": "reference",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Better Web Type",
+          "url": "https://betterwebtype.com/",
+          "description": "A course on web typography for designers and developers.",
+          "chooseWhen": "You are a developer and want the basics of web typography.",
+          "compareWith": ["Practical Typography"],
+          "type": "course",
+          "level": "beginner",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "Icons",
+      "resources": [
+        {
+          "name": "Lucide",
+          "url": "https://lucide.dev/",
+          "description": "A consistent open source icon set, and the default in shadcn/ui.",
+          "chooseWhen": "You need one consistent, general-purpose icon set.",
+          "compareWith": ["Phosphor Icons", "Heroicons"],
+          "type": "library",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26",
+          "pick": true
+        },
+        {
+          "name": "Icônes",
+          "url": "https://icones.js.org/",
+          "description": "Searches many open source icon sets at once.",
+          "chooseWhen": "You want to search many open source icon sets in one place.",
+          "compareWith": ["Iconify"],
+          "type": "tool",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Heroicons",
+          "url": "https://heroicons.com/",
+          "description": "Clean SVG icons by the makers of Tailwind CSS.",
+          "chooseWhen": "You use Tailwind CSS and need a small, consistent set.",
+          "compareWith": ["Lucide", "Tabler Icons"],
+          "type": "library",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2022-09-05",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Phosphor Icons",
+          "url": "https://phosphoricons.com/",
+          "description": "A flexible icon family in several weights.",
+          "chooseWhen": "You need several weights of the same icon.",
+          "compareWith": ["Lucide"],
+          "type": "library",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2024-11-20",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Tabler Icons",
+          "url": "https://tabler.io/icons",
+          "description": "A very large set of customizable stroke icons.",
+          "chooseWhen": "You need a large set with one consistent outline style.",
+          "compareWith": ["Lucide", "Phosphor Icons"],
+          "type": "library",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Simple Icons",
+          "url": "https://simpleicons.org/",
+          "description": "SVG icons for popular brands.",
+          "chooseWhen": "You need brand logos, which general icon sets usually leave out.",
+          "compareWith": ["Lucide"],
+          "type": "library",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2021-08-20",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Iconify",
+          "url": "https://iconify.design/",
+          "description": "One framework for using icons from many open source sets.",
+          "chooseWhen": "You use icons from several sets and want one way to load them.",
+          "compareWith": ["Icônes", "React Icons"],
+          "type": "library",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Remix Icon",
+          "url": "https://remixicon.com/",
+          "description": "A neutral icon set in line and fill styles.",
+          "type": "library",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Font Awesome",
+          "url": "https://fontawesome.com/",
+          "description": "A very widely used icon library, with a large free set.",
+          "chooseWhen": "You need a wide range of icons that people already recognize.",
+          "compareWith": ["Lucide"],
+          "type": "library",
+          "level": "all",
+          "price": "freemium",
+          "addedAt": "2021-08-20",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Material Symbols",
+          "url": "https://fonts.google.com/icons",
+          "description": "Google's variable icon set with adjustable weight and fill.",
+          "chooseWhen": "Your interface follows Material Design.",
+          "compareWith": ["Lucide"],
+          "type": "library",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2021-08-20",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Hugeicons",
+          "url": "https://hugeicons.com/",
+          "description": "A very large icon collection in several styles.",
+          "type": "library",
+          "level": "all",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Iconoir",
+          "url": "https://iconoir.com/",
+          "description": "An open source set of clean outline icons.",
+          "type": "library",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "React Icons",
+          "url": "https://react-icons.github.io/react-icons/",
+          "description": "Popular icon packs behind one React import.",
+          "chooseWhen": "A React project needs icons from several sets in one package.",
+          "compareWith": ["Iconify"],
+          "type": "library",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Bootstrap Icons",
+          "url": "https://icons.getbootstrap.com/",
+          "description": "A solid general set that also works without Bootstrap.",
+          "chooseWhen": "You already use Bootstrap.",
+          "compareWith": ["Heroicons"],
+          "type": "library",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2021-08-20",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "Images and illustrations",
+      "resources": [
+        {
+          "name": "Unsplash",
+          "url": "https://unsplash.com/",
+          "description": "High quality photos that are free to use.",
+          "chooseWhen": "You want photos that look less like stock images.",
+          "compareWith": ["Pexels", "Pixabay"],
+          "type": "tool",
+          "level": "all",
+          "price": "freemium",
+          "addedAt": "2021-08-21"
+        },
+        {
+          "name": "Pexels",
+          "url": "https://www.pexels.com/",
+          "description": "Free stock photos and videos.",
+          "chooseWhen": "You need free videos as well as photos.",
+          "compareWith": ["Unsplash", "Pixabay"],
+          "type": "tool",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2021-08-21"
+        },
+        {
+          "name": "Open Peeps",
+          "url": "https://www.openpeeps.com/",
+          "description": "A hand-drawn library of people you can mix and match.",
+          "chooseWhen": "You want hand-drawn people that you can combine.",
+          "compareWith": ["Humaaans"],
+          "type": "tool",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2024-11-20",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "unDraw",
+          "url": "https://undraw.co/",
+          "description": "Open source illustrations you can recolor to match a brand.",
+          "chooseWhen": "You need flat illustrations that match your brand color.",
+          "compareWith": ["Storyset", "Humaaans"],
+          "type": "tool",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Pixabay",
+          "url": "https://pixabay.com/",
+          "description": "Free photos, illustrations and video.",
+          "chooseWhen": "You also need illustrations, vectors or audio.",
+          "compareWith": ["Pexels", "Unsplash"],
+          "type": "tool",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2021-08-21"
+        },
+        {
+          "name": "Humaaans",
+          "url": "https://www.humaaans.com/",
+          "description": "Mix-and-match illustrations of people.",
+          "chooseWhen": "You want to build scenes by mixing people and poses.",
+          "compareWith": ["Open Peeps", "unDraw"],
+          "type": "tool",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2024-11-20",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Doodle Ipsum",
+          "url": "https://doodleipsum.com/",
+          "description": "Placeholder illustrations for mockups.",
+          "type": "tool",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2021-09-17",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Hero Patterns",
+          "url": "https://heropatterns.com/",
+          "description": "Repeatable SVG background patterns.",
+          "chooseWhen": "You need a subtle repeating SVG background.",
+          "type": "tool",
+          "level": "beginner",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Storyset",
+          "url": "https://storyset.com/",
+          "description": "Illustrations you can recolor and animate.",
+          "chooseWhen": "You want illustrations you can edit or animate before download.",
+          "compareWith": ["unDraw"],
+          "type": "tool",
+          "level": "beginner",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "SVG Repo",
+          "url": "https://www.svgrepo.com/",
+          "description": "A large searchable library of open-licensed vectors.",
+          "type": "tool",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Shots",
+          "url": "https://shots.so/",
+          "description": "Places screenshots in clean device mockups.",
+          "type": "tool",
+          "level": "beginner",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "Design systems",
+      "resources": [
+        {
+          "name": "Carbon",
+          "url": "https://www.carbondesignsystem.com/",
+          "description": "IBM's open source design system, with thorough usage guidance.",
+          "chooseWhen": "You want to see how a large system documents usage, not only components.",
+          "compareWith": ["GOV.UK Design System"],
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2022-06-17",
+          "checkedAt": "2026-12-26",
+          "pick": true
+        },
+        {
+          "name": "Primer",
+          "url": "https://primer.style/",
+          "description": "GitHub's design system, documented in the open.",
+          "chooseWhen": "You build something that should feel at home on GitHub.",
+          "compareWith": ["Carbon"],
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2022-06-17",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Atlassian Design System",
+          "url": "https://atlassian.design/",
+          "description": "Foundations, content guidelines and components from Atlassian.",
+          "chooseWhen": "You build apps for Jira or Confluence, or want detailed content rules.",
+          "compareWith": ["Carbon", "Primer"],
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2022-06-17",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "GOV.UK Design System",
+          "url": "https://design-system.service.gov.uk/",
+          "description": "Research-backed patterns, especially strong on forms.",
+          "chooseWhen": "You design forms and services that everyone must be able to use.",
+          "compareWith": ["U.S. Web Design System"],
+          "type": "reference",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Material Design 3",
+          "url": "https://m3.material.io/",
+          "description": "Google's design system and its reasoning.",
+          "chooseWhen": "You design for Android, or want guidance on color and motion.",
+          "compareWith": ["Human Interface Guidelines", "Fluent 2"],
+          "type": "reference",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "The Component Gallery",
+          "url": "https://component.gallery/",
+          "description": "Compares how different design systems build the same component.",
+          "chooseWhen": "You want to see how many systems design the same component.",
+          "compareWith": ["Design Systems Repo"],
+          "type": "reference",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Spectrum",
+          "url": "https://spectrum.adobe.com/",
+          "description": "Adobe's design system for complex creative tools.",
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Fluent 2",
+          "url": "https://fluent2.microsoft.design/",
+          "description": "Microsoft's design system for web and native apps.",
+          "chooseWhen": "You build for Windows or Microsoft 365.",
+          "compareWith": ["Material Design 3"],
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Geist Design System",
+          "url": "https://vercel.com/geist/introduction",
+          "description": "Vercel's system for consistent web experiences.",
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Design Systems Repo",
+          "url": "https://designsystemsrepo.com/",
+          "description": "A collection of design system examples and articles.",
+          "chooseWhen": "You look for examples of complete design systems.",
+          "compareWith": ["The Component Gallery"],
+          "type": "reference",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Human Interface Guidelines",
+          "url": "https://developer.apple.com/design/human-interface-guidelines",
+          "description": "Apple's guidance, useful for interaction principles on any platform.",
+          "chooseWhen": "You design for Apple platforms.",
+          "compareWith": ["Material Design 3", "Fluent 2"],
+          "type": "reference",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "U.S. Web Design System",
+          "url": "https://designsystem.digital.gov/",
+          "description": "Accessible patterns for government sites, with clear guidance.",
+          "chooseWhen": "You build a U.S. government site, or want its accessible patterns.",
+          "compareWith": ["GOV.UK Design System"],
+          "type": "reference",
+          "level": "intermediate",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Style Dictionary",
+          "url": "https://styledictionary.com/",
+          "description": "Turns design tokens into code for every platform.",
+          "chooseWhen": "You turn design tokens into code for several platforms.",
+          "compareWith": ["Design Tokens Community Group"],
+          "type": "tool",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Design Tokens Community Group",
+          "url": "https://www.designtokens.org/",
+          "description": "The group behind the shared format for design tokens.",
+          "type": "reference",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "title": "Inspiration",
+      "resources": [
+        {
+          "name": "SEE+SAW",
+          "url": "https://www.seesaw.website/",
+          "description": "A curated gallery of well-designed websites.",
+          "type": "reference",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2024-09-20",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Codrops",
+          "url": "https://tympanus.net/codrops/",
+          "description": "Creative experiments and tutorials with full source code.",
+          "type": "blog",
+          "level": "advanced",
+          "price": "free",
+          "addedAt": "2021-09-24"
+        },
+        {
+          "name": "Mobbin",
+          "url": "https://mobbin.com/",
+          "description": "Screens and flows from real apps, easy to search.",
+          "chooseWhen": "You want to see how real apps solve a screen or flow.",
+          "compareWith": ["Land-book"],
+          "type": "reference",
+          "level": "all",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Recent",
+          "url": "https://recent.design/",
+          "description": "A gallery of ambitious web design, formerly known as Godly.",
+          "type": "reference",
+          "level": "all",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Awwwards",
+          "url": "https://www.awwwards.com/",
+          "description": "Award-winning sites with jury scores.",
+          "chooseWhen": "You look for experimental and highly visual sites.",
+          "compareWith": ["Siteinspire", "SEE+SAW"],
+          "type": "reference",
+          "level": "all",
+          "price": "freemium",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Land-book",
+          "url": "https://land-book.com/",
+          "description": "Landing pages sorted by type, style and industry.",
+          "chooseWhen": "You design a landing page and need references.",
+          "compareWith": ["Mobbin", "Siteinspire"],
+          "type": "reference",
+          "level": "all",
+          "price": "freemium",
+          "addedAt": "2026-12-26"
+        },
+        {
+          "name": "Minimal Gallery",
+          "url": "https://minimal.gallery/",
+          "description": "A hand-picked collection of simple, well-made websites.",
+          "chooseWhen": "You prefer simple, quiet design.",
+          "compareWith": ["Siteinspire"],
+          "type": "reference",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "name": "Siteinspire",
+          "url": "https://www.siteinspire.com/",
+          "description": "A long-running showcase you can filter by style and subject.",
+          "chooseWhen": "You want to filter good sites by style or type.",
+          "compareWith": ["Awwwards", "Minimal Gallery"],
+          "type": "reference",
+          "level": "all",
+          "price": "freemium",
+          "addedAt": "2026-12-26"
+        },
+        {
+          "name": "Figma Community",
+          "url": "https://www.figma.com/community",
+          "description": "Free files, plugins and UI kits from other designers.",
+          "type": "tool",
+          "level": "all",
+          "price": "free",
+          "addedAt": "2026-12-26",
+          "checkedAt": "2026-12-26"
+        }
+      ]
+    }
+  ]
+}
