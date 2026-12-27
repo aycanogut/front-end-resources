@@ -1,36 +1,37 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { ResourceBrowser } from '@/components/resource-browser';
-import { getTopic, topics } from '@/lib/resources';
+import { readView } from '@/lib/filters';
+import { getTopic } from '@/lib/resources';
 
-export const dynamicParams = false;
-
-export function generateStaticParams() {
-  return topics.map(topic => ({ topic: topic.slug }));
-}
-
-export async function generateMetadata({ params }: PageProps<'/resources/[topic]'>): Promise<Metadata> {
+export async function generateMetadata({ params, searchParams }: PageProps<'/resources/[topic]'>): Promise<Metadata> {
   const topic = getTopic((await params).topic);
   if (!topic) notFound();
 
+  const view = readView(await searchParams);
+  const shared = topic.resources.find(resource => resource.name === view.resource);
+
   return {
-    title: `${topic.title} resources`,
-    description: topic.description,
+    title: shared?.name ?? `${topic.title} resources`,
+    description: shared?.description ?? topic.description,
     alternates: { canonical: `/resources/${topic.slug}` },
   };
 }
 
-export default async function TopicPage({ params }: PageProps<'/resources/[topic]'>) {
+export default async function TopicPage({ params, searchParams }: PageProps<'/resources/[topic]'>) {
   const topic = getTopic((await params).topic);
   if (!topic) notFound();
 
+  const view = readView(await searchParams);
+
   return (
     <ResourceBrowser
-      key={topic.slug}
+      key={`${topic.slug}${JSON.stringify(view)}`}
       title={topic.title}
       description={topic.description}
       resources={topic.resources}
       groupBy="group"
+      initialView={view}
     />
   );
 }

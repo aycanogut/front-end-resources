@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { useEffect, useRef, useState, type KeyboardEvent } from 'react';
-import { EMPTY_FILTERS, filterResources, toQueryString, type Filters } from '@/lib/filters';
+import { EMPTY_FILTERS, filterResources, toQueryString, type Filters, type View } from '@/lib/filters';
 import type { ListedResource } from '@/lib/resources';
 import { ResourceDetail } from './resource-detail';
 import { ResourceFilters } from './resource-filters';
@@ -12,24 +12,47 @@ type Props = {
   title: string;
   description: string;
   resources: ListedResource[];
-  groupBy: 'topicTitle' | 'group';
-  initialFilters?: Filters;
+  groupBy: keyof typeof groupTitles;
+  initialView: View;
 };
 
 const DESKTOP_QUERY = '(min-width: 64rem)';
 const RELATED_LIMIT = 4;
+const URL_DELAY_MS = 250;
 
-export function ResourceBrowser({ title, description, resources, groupBy, initialFilters = EMPTY_FILTERS }: Props) {
-  const [filters, setFilters] = useState(initialFilters);
-  const [selectedName, setSelectedName] = useState<string>();
-  const [isExpanded, setIsExpanded] = useState(false);
+const monthFormat = new Intl.DateTimeFormat('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+const groupTitles = {
+  topic: (resource: ListedResource) => resource.topicTitle,
+  group: (resource: ListedResource) => resource.group,
+  month: (resource: ListedResource) => monthFormat.format(new Date(resource.addedAt)),
+};
+
+export function ResourceBrowser({ title, description, resources, groupBy, initialView }: Props) {
+  const [filters, setFilters] = useState(initialView.filters);
+  const [selectedName, setSelectedName] = useState(initialView.resource);
+  const [isExpanded, setIsExpanded] = useState(initialView.resource !== '');
   const searchRef = useRef<HTMLInputElement>(null);
   const listRef = useRef<HTMLDivElement>(null);
 
   const results = filterResources(resources, filters);
-  const groups = Map.groupBy(results, resource => resource[groupBy]);
-  const selected = results.find(resource => resource.name === selectedName) ?? results[0];
-  const showsEverything = groupBy === 'topicTitle';
+  const groups = Map.groupBy(results, groupTitles[groupBy]);
+  const chosen = results.find(resource => resource.name === selectedName);
+  const selected = chosen ?? results[0];
+  const showsEverything = groupBy === 'topic';
+  const query = toQueryString({ filters, resource: chosen?.name ?? '' });
+
+  // Browsers limit how often a page can change its URL, so fast typing and held arrow keys must not write every step.
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      if (window.location.search !== query) window.history.replaceState(null, '', `${window.location.pathname}${query}`);
+    }, URL_DELAY_MS);
+
+    return () => clearTimeout(timer);
+  }, [query]);
+
+  useEffect(() => {
+    if (initialView.resource) findRow(initialView.resource)?.scrollIntoView({ block: 'center' });
+  }, [initialView.resource]);
 
   useEffect(() => {
     function focusSearch(event: globalThis.KeyboardEvent) {
@@ -45,9 +68,7 @@ export function ResourceBrowser({ title, description, resources, groupBy, initia
   }, []);
 
   function updateFilters(changes: Partial<Filters>) {
-    const next = { ...filters, ...changes };
-    setFilters(next);
-    if (showsEverything) window.history.replaceState(null, '', `${window.location.pathname}${toQueryString(next)}`);
+    setFilters({ ...filters, ...changes });
   }
 
   function toggleRow(name: string) {
@@ -56,8 +77,12 @@ export function ResourceBrowser({ title, description, resources, groupBy, initia
     setIsExpanded(!isSame || !isExpanded || window.matchMedia(DESKTOP_QUERY).matches);
   }
 
+  function findRow(name: string) {
+    return listRef.current?.querySelector<HTMLButtonElement>(`[data-resource="${CSS.escape(name)}"]`);
+  }
+
   function focusRow(name: string) {
-    const row = listRef.current?.querySelector<HTMLButtonElement>(`[data-resource="${CSS.escape(name)}"]`);
+    const row = findRow(name);
     row?.focus({ preventScroll: true });
     row?.scrollIntoView({ block: 'nearest' });
   }
@@ -151,7 +176,7 @@ export function ResourceBrowser({ title, description, resources, groupBy, initia
               <p className="text-muted mt-1">Try fewer words or remove a filter.</p>
               {!showsEverything && filters.q && (
                 <Link
-                  href={`/${toQueryString({ ...EMPTY_FILTERS, q: filters.q })}`}
+                  href={`/${toQueryString({ filters: { ...EMPTY_FILTERS, q: filters.q }, resource: '' })}`}
                   className="text-accent mt-4 inline-block py-1 font-medium underline-offset-4 hover:underline"
                 >
                   Search all topics for “{filters.q}”

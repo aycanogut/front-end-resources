@@ -107,7 +107,7 @@ export function Sidebar({ topicLinks, total }: Props) {
           </button>
         </div>
 
-        {renderLinks([{ href: '/', label: 'All resources', count: total }, ...topicLinks])}
+        {renderLinks([{ href: '/', label: 'All resources', count: total }, { href: '/new', label: 'Recently added' }, ...topicLinks])}
 
         <h2 className="text-muted mt-6 mb-2 px-2 text-xs font-medium">Decide</h2>
         {renderLinks(decideLinks)}

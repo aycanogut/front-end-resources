@@ -1,8 +1,11 @@
 import { ArrowUpRight } from 'lucide-react';
 import Link from 'next/link';
 import type { ReactNode } from 'react';
+import { getSharePath } from '@/lib/filters';
 import { LEVEL_LABELS, PRICE_LABELS, TYPE_LABELS } from '@/lib/labels';
 import type { ListedResource } from '@/lib/resources';
+import { CopyLink } from './copy-link';
+import { SiteIcon } from './site-icon';
 
 type Props = {
   resource: ListedResource;
@@ -23,21 +26,27 @@ export function ResourceDetail({ resource, alternatives, related = [], onSelect 
 
   return (
     <div className="max-w-2xl">
-      <h2 className="text-2xl font-semibold tracking-tight wrap-break-word">{resource.name}</h2>
+      <div className="flex items-center gap-4">
+        <SiteIcon resource={resource} />
+        <h2 className="min-w-0 text-2xl font-semibold tracking-tight wrap-break-word">{resource.name}</h2>
+      </div>
       <p className="mt-2 text-pretty">{resource.description}</p>
-      <a
-        href={resource.url}
-        target="_blank"
-        rel="noopener"
-        className="bg-signal text-on-signal mt-6 inline-flex h-10 items-center gap-2 rounded-md px-4 text-sm font-medium hover:brightness-95"
-      >
-        Open {new URL(resource.url).hostname.replace(/^www\./, '')}
-        <ArrowUpRight
-          className="size-4"
-          aria-hidden
-        />
-        <span className="sr-only">in a new tab</span>
-      </a>
+      <div className="mt-6 flex flex-wrap gap-2">
+        <a
+          href={resource.url}
+          target="_blank"
+          rel="noopener"
+          className="bg-signal text-on-signal inline-flex h-10 items-center gap-2 rounded-md px-4 text-sm font-medium hover:brightness-95"
+        >
+          Open {new URL(resource.url).hostname.replace(/^www\./, '')}
+          <ArrowUpRight
+            className="size-4"
+            aria-hidden
+          />
+          <span className="sr-only">in a new tab</span>
+        </a>
+        <CopyLink path={getSharePath(resource)} />
+      </div>
 
       <dl className="border-line mt-8 grid grid-cols-2 gap-x-6 gap-y-4 border-y py-4 xl:grid-cols-4">
         {facts.map(fact => (
@@ -100,10 +109,13 @@ function ResourceButtons({ resources, onSelect }: { resources: ListedResource[];
           <button
             type="button"
             onClick={() => onSelect(resource.name)}
-            className="group w-full cursor-pointer py-2 text-left"
+            className="group flex w-full cursor-pointer items-center gap-4 py-2 text-left"
           >
-            <span className="text-accent block font-medium underline-offset-4 group-hover:underline">{resource.name}</span>
-            <span className="text-muted block text-sm text-pretty">{resource.description}</span>
+            <SiteIcon resource={resource} />
+            <span className="min-w-0">
+              <span className="text-accent block font-medium underline-offset-4 group-hover:underline">{resource.name}</span>
+              <span className="text-muted block text-sm text-pretty">{resource.description}</span>
+            </span>
           </button>
         </li>
       ))}

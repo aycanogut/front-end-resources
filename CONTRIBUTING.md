@@ -1,6 +1,6 @@
 # Contributing
 
-This is a small, curated collection. Most suggestions are declined, including good ones, because a shorter list is more useful.
+This is a curated collection. Most suggestions are declined, including good ones, because a focused list is more useful.
 
 ## Suggest a resource
 
@@ -60,6 +60,7 @@ When a tool becomes outdated, remove it from its topic and add it to `content/ar
 Run these before you commit:
 
 ```bash
+pnpm fetch-icons
 pnpm validate
 pnpm check-links
 ```

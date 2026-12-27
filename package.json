@@ -13,6 +13,7 @@
     "start": "next start",
     "validate": "node scripts/validate.ts",
     "check-links": "node scripts/check-links.ts",
+    "fetch-icons": "node scripts/fetch-icons.ts",
     "typecheck": "next typegen && tsc --noEmit",
     "format": "prettier --write .",
     "format:check": "prettier --check ."

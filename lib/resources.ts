@@ -1,5 +1,6 @@
 import archiveData from '../content/archive.json' with { type: 'json' };
 import guidesData from '../content/guides.json' with { type: 'json' };
+import iconFiles from '../content/icons.json' with { type: 'json' };
 import accessibility from '../content/resources/accessibility.json' with { type: 'json' };
 import ai from '../content/resources/ai.json' with { type: 'json' };
 import career from '../content/resources/career.json' with { type: 'json' };
@@ -35,7 +36,12 @@ export type ListedResource = Resource & {
   topicTitle: string;
   group: string;
   guide?: { slug: string; question: string };
+  icon?: string;
 };
+
+const RECENT_DAYS = 180;
+const DAY_MS = 86_400_000;
+const iconPaths = new Map((iconFiles as string[]).map(file => [file.replace(/\.(png|jpg)$/, ''), `/icons/${file}`]));
 
 export const guides = guidesSchema.parse(guidesData);
 
@@ -47,13 +53,25 @@ function findGuide(name: string) {
 export const topics = (Object.keys(topicFiles) as TopicSlug[]).map(slug => {
   const { title, description, groups } = topicSchema.parse(topicFiles[slug]);
   const resources: ListedResource[] = groups.flatMap(group =>
-    group.resources.map(resource => ({ ...resource, topic: slug, topicTitle: title, group: group.title, guide: findGuide(resource.name) }))
+    group.resources.map(resource => ({
+      ...resource,
+      topic: slug,
+      topicTitle: title,
+      group: group.title,
+      guide: findGuide(resource.name),
+      icon: iconPaths.get(new URL(resource.url).hostname),
+    }))
   );
 
   return { slug, title, description, resources };
 });
 
 export const allResources = topics.flatMap(topic => topic.resources);
+
+const newestFirst = allResources.toSorted((a, b) => b.addedAt.localeCompare(a.addedAt));
+const recentLimit = Date.parse(newestFirst[0].addedAt) - RECENT_DAYS * DAY_MS;
+export const recentResources = newestFirst.filter(resource => Date.parse(resource.addedAt) >= recentLimit);
+
 export const archive = archiveSchema.parse(archiveData);
 
 export function getTopic(slug: string) {
